@@ -1,0 +1,241 @@
+{
+  "slug": "street-fighter-ex3-legacy",
+  "title": "Street Fighter EX3 (legacy)",
+  "category": "official-game",
+  "original_url": "http://www.arika.co.jp/prod/ex3_ex01.html",
+  "original_host": "www.arika.co.jp",
+  "original_scope": "/prod/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20001009182702",
+  "primary_snapshot_url": "https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/prod/ex3_ex01.html",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20001009182702",
+      "asset": "board/index.html"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "dep/index.html"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/bg.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/blue.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_01.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_02.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_03.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_04.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_05.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_06.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_07.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_08.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_09.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_10.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_11.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_12.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_13.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_14.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_15.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_s1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_s2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_s3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/clow_s4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh01-01.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh01-02.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh01-03.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_01.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_02.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_03.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_05.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_06.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_07.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_02_09.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_ind01.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_ind02.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_ind03.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_ind04.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/eh_logo.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/empty.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_balr.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_blan.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ba1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ba2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ba3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ba4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_bl1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_bl2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ch1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ch2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_cj1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_cj2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_dd1.gif"
+    }
+  ],
+  "missing_assets": [
+    "Image4.gif",
+    "board/board00/index.html",
+    "board/board01/index.html",
+    "board/board02/index.html",
+    "board/main.html",
+    "card/clow_a01.jpg",
+    "card/clow_a02.jpg",
+    "card/clow_a03.jpg",
+    "ex3_i_map.html",
+    "gif/cyan.gif",
+    "gif/eh_02_04.jpg",
+    "gif/eh_02_08.jpg",
+    "gif/ex2_c_dh1.gif"
+  ],
+  "captured_at": "2026-05-16T08:18:14.314322Z",
+  "tool": "wget",
+  "scope_notes": "",
+  "notes": ""
+}

@@ -1,0 +1,369 @@
+﻿<!DOCTYPE HTML>
+<html><head>
+<meta charset="utf-8">
+<meta name="description" content="株式会社アリカの公式ホームページです。当社は家庭用、業務用、モバイル向けの様々なゲームソフトを開発しています。">
+<meta name="keywords" content="株式会社アリカ,アリカ,ARIKA,ゲーム">
+<title>アリカホームページ</title>
+
+
+<!-- NINJA ANALYZE -->
+<script type="text/javascript">
+//<![CDATA[
+(function(d) {
+  var sc=d.createElement("script"),
+      ins=d.getElementsByTagName("script")[0];
+  sc.type="text/javascript";
+  sc.src=("https:"==d.location.protocol?"https://":"http://") + "code.analysis.shinobi.jp" + "/ninja_ar/NewScript?id=00327759&hash=bd0e04b8&zone=36";
+  sc.async=true;
+  ins.parentNode.insertBefore(sc, ins);
+})(document);
+//]]>
+</script>
+<!-- /NINJA ANALYZE -->
+
+<link href="mystyle.css" rel="stylesheet" type="text/css">
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+
+
+
+</head>
+
+<body onLoad="MM_preloadImages('material/tab_news3.gif','material/text_sitemap2.gif','material/text_english2.gif','material/text_sitepolicy2.gif','material/text_privacy2.gif','material/text_contact2.gif','material/tab_game3.gif','material/tab_company3.gif','material/tab_recruit3.gif','material/tab_shop3.gif','material/tab_special3.gif','image_game2.jpg','image_game1.jpg','image_game3.jpg','image_game4.jpg')">
+<div id="territory">
+<div id="header">
+<p><a name="page_top" id="page_top"></a><br>
+  <img src="material/arika_rogo.gif" width="111" height="30" id="Image2"></p>
+</div>
+<div id="header_menu">
+  <p><a href="sitemap/sitemap.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','material/text_sitemap2.gif',1)"><img src="material/text_sitemap1.gif" alt="サイトマップ" name="Image9" width="110" height="20" border="0"></a><a href="http://www.arika.co.jp/arika_eng/index.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image10','','material/text_english2.gif',1)"><img src="material/text_english1.gif" alt="英語版HPへ" name="Image10" width="70" height="20" border="0"></a></p>
+</div>
+<div id="content">
+    <p><a href="news/news.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','material/tab_news3.gif',1)"><img src="material/tab_news2.gif" alt="ニュースリリース" name="Image8" width="100" height="40" border="0"></a><a href="game/game.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image14','','material/tab_game3.gif',1)"><img src="material/tab_game2.gif" alt="製品関連情報" name="Image14" width="100" height="40" border="0"></a><a href="company/company.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image15','','material/tab_company3.gif',1)"><img src="material/tab_company2.gif" alt="会社情報" name="Image15" width="100" height="40" border="0"></a><a href="recruit/recruit.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image16','','material/tab_recruit3.gif',1)"><img src="material/tab_recruit2.gif" alt="採用情報" name="Image16" width="100" height="40" border="0"></a><a href="shop/shop.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image17','','material/tab_shop3.gif',1)"><img src="material/tab_shop2.gif" alt="通信販売" name="Image17" width="100" height="40" border="0"></a><a href="special/special.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image18','','material/tab_special3.gif',1)"><img src="material/tab_special2.gif" alt="Special" name="Image18" width="100" height="40" border="0"></a><br>
+    </p>
+</div>
+  <div id="headline">	
+   <img src="material/headline.gif" width="860" height="10">
+  </div>
+  <div class="gametitle">
+
+<!-- 画像を一定時間ごと入れ替える -->
+
+<!-- First, add jQuery (and jQuery UI if using custom easing or animation -->
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.18/jquery-ui.min.js"></script>
+
+<!-- Second, add the Timer and Easing plugins -->
+<script type="text/javascript" src="js/jquery.timers-1.2.js"></script>
+<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+
+<!-- Third, add the GalleryView Javascript and CSS files -->
+<script type="text/javascript" src="js/jquery.galleryview-3.0-dev.js"></script>
+<!-- <link type="text/css" rel="stylesheet" href="css/jquery.galleryview-3.0-dev.css" /> -->
+
+<!-- Lastly, call the galleryView() function on your unordered list(s) -->
+<script type="text/javascript">
+	$(function(){
+	$('#myGallery').galleryView({
+	transition_interval: 5000, 	<!-- 画面切り替え待ち時間 -->
+	panel_width: 852,		<!-- メイン画面の幅 -->
+	panel_height: 302,		<!-- メイン画面の高さ -->
+	show_filmstrip_nav: false,	<!-- メイン画面ナビの表示 -->
+	autoplay: true,		<!-- 自動再生 -->
+	frame_width: 143,		<!-- サムネイルの幅 -->
+	frame_height: 50,		<!-- サムネイルの高さ -->
+	show_infobar: false,		<!-- 画像のテキスト表示 -->
+	frame_gap : 0,		<!-- フレームの幅 -->
+	panel_animation: 'crossfade',	<!-- 画面の切替効果 -->
+});
+	});
+</script>
+</head>
+
+<!-- 紹介画像の格納場所 -->
+<ul id="myGallery">
+	<!-- 保管1
+    <li><a href="product/pitapat/index.html" target="_blank">
+        		<img data-frame="banner1.gif" src="image_game1.jpg" style="border:none" alt="" /></a>
+    -->
+    <!-- 保管2
+	<li><a href="http://www.arika.co.jp/product/jmt_hp/index.html" target="_blank"> 
+        		<img data-frame="banner2.gif" src="image_game2.jpg" style="border:none" alt="" /></a>
+	-->
+       
+    <li><a href="#">
+        		<img data-frame="banner1.gif" src="image_game1.jpg" style="border:none" alt="" /></a>
+    <li><a href="product/pitapat/index.html" target="_blank"> 
+        		<img data-frame="banner2.gif" src="image_game2.jpg" style="border:none" alt="" /></a>
+    <li><a href="shop/shop.html" target="_blank">
+        		<img data-frame="banner3.gif" src="image_game3.jpg" style="border:none" alt="" /></a>
+	<li><a href="special/special_wallpaper/wallpaper.html" target="_blank">
+        		<img data-frame="banner4.gif" src="image_game4.jpg" style="border:none" alt="" /></a>
+</ul>
+</div>
+<!-- 画像を一定時間ごと入れ替える -->
+
+<br>  
+  <div class="info_860">
+    <span class="font_bold"><br>
+    ■夏季休業のお知らせ<br>
+    </span>
+    <p>　誠に勝手ながら、弊社では下記期間を夏季休業とさせていただきます。<br>
+      　期間中はご不便をおかけしますが、どうぞよろしくお願い致します。<br>
+    </p>
+    <p>　・2016年8月11日（木）～8月16日（火）<br>
+  <br>
+  </p>
+  </div>
+  
+  <br>
+  <div class="column_pickup"> 
+    <div class="column_pickup_title_t">
+<img src="title_pick_t.gif" width="600" height="30"></div>
+    <div class="column_pickup1">
+    
+    
+    
+    
+<p>
+  <!--　ここよりピックアップ情報を追加　--><span class="font_bold">■創立20周年のご挨拶</span><br>
+  <br>
+  おかげさまで、株式会社アリカは2015年11月1日をもちまして創立20周年を迎えることとなりました。<br>
+  これもひとえに皆様のご支援、ご愛顧の賜と心より御礼申し上げます。<br>
+  これを機にスタッフ一同決意を新たに、いま一度創業の精神に立ちかえり、一層の努力を行って<br>
+  参ります。<br>
+  <br>
+今後とも、何卒ご支援ご愛顧を賜りますよう、よろしくお願い申し上げます。<br>
+<br>
+<center>
+<img src="20rogo.jpg" width="400" height="206" style="border:none"><br>
+</center>
+<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　株式会社アリカ<br>
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　スタッフ一同<br>
+<hr class="hr">
+
+<div class="pickup_left360"> <span class="font_bold">■Apple Storeにて「てくてくビート」の配信を開始しました。</span><br>
+        <br>
+→<a href="product/pitapat/index.html" target="_blank">ゲーム紹介ページへ</a></div>
+    
+    
+    
+    <div class="pickup_right180"><img src="icon_tekuteku.png" width="100" height="100" style="border:none"></div>
+	<br clear="right">
+    
+<hr class="hr">    
+    
+    
+<div class="pickup_left360"><span class="font_bold">■7～8月度の壁紙カレンダーの配布を開始しました!!</span><br>
+  <br>
+新企画として、アリカオリジナル壁紙カレンダーの配布を開始  <br>
+  しました。<br>
+  絵柄は隔月毎に更新して参りますので、どうぞお楽しみに!!</div>
+<div class="pickup_right180"><a href="special/special_wallpaper/wallpaper.html"><img src="special/special_wallpaper/img_calendar/image_2016_07-08.gif" width="180" height="101" style="border:none"></a></div>
+<br clear="right">
+
+<hr class="hr">
+<div class="pickup_left_game">
+  <img src="game/soft_jmtl.gif" width="50" height="50">
+</div>
+<div class="pickup_right490">
+  <span class="font_bold">Xbox360用インディーズゲーム<br>
+「Jewelry Master Twinkle」シリーズ好評配信中です!!</span><br>
+<br>→<a href="http://www.arika.co.jp/product/jmt_hp/index.html" target="_blank">公式ホームページへ</a></div>
+<br clear="right">
+<hr class="hr">
+<div class="pickup_left_game">
+<img src="shop/cd_dol.gif" width="60" height="60"></div>
+<div class="pickup_right490">
+<span class="font_bold">「DRUAGA ONLINE -THE STORY OF AON- SOUNDTRACK」<br>
+好評発売中です!!</span><br><br>
+→<a href="shop/shop.html">購入はこちらから</a></div>
+<p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p> 
+    </div>
+   
+    <div class="column_pickup_title_b">
+<img src="title_pick_b.gif" width="600" height="10"></div>
+<br>
+<img src="title_pick2_t.gif" width="600" height="30">
+    <div class="column_pickup2">
+    
+<p>
+  
+<!-- ここより新着情報を追加 -->
+
+
+<span class="font_red">2016年6月27日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー7-8月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">
+
+<span class="font_red">2016年4月28日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー5-6月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">
+
+<span class="font_red">2016年4月1日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="recruit/recruit.html" target="_top" class="font_bold">「採用情報」の内容を更新しました。 </a><br />
+  	<br />
+	採用の応募期間を掲載いたしました。<br>
+	<br>
+    
+    <img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="company/company.html" target="_top" class="font_bold">「会社情報」の内容を更新しました。 </a><br>
+    
+
+<hr class="hr3">
+
+<span class="font_red">2016年2月29日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー3-4月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">
+
+<span class="font_red">2015年12月25日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー1-2月度分の配布を開始いたしました。<br>
+    
+<hr class="hr3">
+
+<span class="font_red">2015年10月27日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー11-12月度分の配布を開始いたしました。<br>
+    
+<hr class="hr3">
+
+
+<span class="font_red">2015年8月18日</span><br>
+  	<img src="news/icon_web.gif" alt="web" width="40" height="15" />　<a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">「Special」の内容を更新しました。 </a><br />
+  	<br />
+	オリジナル壁紙カレンダー9-10月度分の配布を開始いたしました。<br>
+    
+<hr class="hr3">
+
+<span class="font_red">2015年7月23日</span><br>
+  	<img src="news/icon_game.gif" alt="web" width="40" height="15" />　<span class="font_bold">スマートフォン向けソフト開発のお知らせ</span><br />
+  	<br />
+  	この度弊社では、株式会社ディー・エヌ・エー(DeNA)様のスマートフォン向け釣りアクションゲーム<br>
+  	『サカナコネクション』の開発を担当させていただいた事をご報告させていただきます。<br>
+  	<br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QQtnVFyUkDU" frameborder="0" allowfullscreen></iframe>
+<br>
+→<a href="http://saka-conne.jp/" target="_blank">公式ホームページはこちら</a><br>
+  	<table width="550" border="0">
+  	  <tr>
+  	    <td colspan="2" align="left"><img src="game/soft_sakana/sakana-logo.jpg" width="550" height="110" alt="サカナコネクション_タイトル"></td>
+  	    </tr>
+  	  <tr>
+  	    <td width="275" align="left"><img src="game/soft_sakana/sakana-ss1.jpg" width="260" height="389"></td>
+  	    <td align="right"><img src="game/soft_sakana/sakana-ss2.jpg" width="260" height="389"></td>
+	    </tr>
+  	  <tr>
+  	    <td colspan="2" class="waku">タイトル：サカナコネクション<br>
+  	      対応ＯＳ：iOS6以上(iPhone4S以降/iPad2以降/iPad mini以降/iPod touch[第5世代]以降)<br>
+  	      　　　　：Android4.0以上<br>
+  	      価　　格：アイテム課金制　　</td>
+  	    </tr>
+	  </table>
+  	&copy;2015 DeNA Co.,Ltd.<br>
+  	<br>
+  	※この件に関するお問い合わせは、株式会社ディー・エヌ・エー(DeNA)様にお願いいたします。<br>
+  	<br>
+
+
+<hr class="hr3">
+
+
+
+    
+
+
+      <p>これより前の情報は<a href="news/news.html">こちら</a>です。</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+    </div>
+    <div class="column_pickup_title_b">
+    <img src="title_pick2_b.gif" width="600" height="10"></div>
+  </div>
+  
+<!-- 曜日によって画像を変えるスクリプト -->   
+<div class="column_pickup_right"> 
+<div class="week">
+
+<script language="JavaScript">
+ <!--
+ var ima = new Date();
+ var hi = ima.getDay();
+ var e = new Array(7);
+ e[0] = "<IMG src= 'image_top1.gif'>";
+ e[1] = "<IMG src= 'image_top2.gif'>";
+ e[2] = "<IMG src= 'image_top3.gif'>";
+ e[3] = "<IMG src= 'image_top4.gif'>";
+ e[4] = "<IMG src= 'image_top5.gif'>";
+ e[5] = "<IMG src= 'image_top6.gif'>";
+ e[6] = "<IMG src= 'image_top7.gif'>"; 
+ document.write(""+e[hi]);
+ //-->
+ </script>  
+</div>
+
+<!-- 曜日によって画像を変えるスクリプト -->
+<p><img src="tag_recruit.gif" width="240" height="30" alt="スタッフ募集のお知らせ"><br><br>
+      <span class="font_bold">現在、2016年度の下記ゲーム開発スタッフ（正社員）を募集しています。</span><br><br>
+      <span class="font_bold">・プログラマー<br>
+    ・プランナー</span><br>
+    <br>
+※応募方法について、詳しくは<a href="recruit/recruit.html">こちら</a>へ<br>
+
+<hr>
+
+<br>    </p>
+<p><br>
+  <br>
+</p>
+</div>
+  <br clear="left">
+  <p>&nbsp;</p>
+  <div id="page_top">
+    <p><a href="#page_top">　 このページの先頭へ</a></p>
+  </div>
+
+  <div id="footer"> 　<a href="sitepolicy/sitepolicy.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image11','','material/text_sitepolicy2.gif',1)"><img src="material/text_sitepolicy1.gif" alt="ご利用にあたって" name="Image11" width="135" height="20" border="0"></a><a href="privacy/privacy.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image12','','material/text_privacy2.gif',1)"><img src="material/text_privacy1.gif" alt="プライバシーポリシー" name="Image12" width="165" height="20" border="0"></a><a href="contact/contact.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image13','','material/text_contact2.gif',1)"><img src="material/text_contact1.gif" alt="お問い合わせ" name="Image13" width="110" height="20" border="0"></a></div>
+  <div id="copyright">
+    <p>©ARIKA Co.,Ltd. ALL RIGHTS RESERVED.</p>
+    <p>&nbsp;</p>
+  </div>
+</div>
+</body>
+</html>

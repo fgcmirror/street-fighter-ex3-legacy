@@ -1,0 +1,157 @@
+--2026-05-16 05:17:51--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/prod/ex3_ex01.html
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/ex3_ex01.html’
+
+     0K .........                                              1023M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-16 05:17:52 (1023 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/ex3_ex01.html’ saved [9654]
+
+--2026-05-16 05:17:53--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/ex3_ex01.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20010620033843id_/http://www.arika.co.jp/gif/ex3_ex01.jpg [following]
+--2026-05-16 05:17:54--  https://web.archive.org/web/20010620033843id_/http://www.arika.co.jp/gif/ex3_ex01.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 43923 (43K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ex3_ex01.jpg’
+
+     0K .......... .......... .......... .......... ..        100%  232K=0.2s
+
+2026-05-16 05:17:55 (232 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ex3_ex01.jpg’ saved [43923/43923]
+
+--2026-05-16 05:17:55--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/empty.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001010085052id_/http://www.arika.co.jp/gif/empty.gif [following]
+--2026-05-16 05:17:56--  https://web.archive.org/web/20001010085052id_/http://www.arika.co.jp/gif/empty.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 43 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/empty.gif’
+
+     0K                                                       100% 20.5M=0s
+
+2026-05-16 05:17:56 (20.5 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/empty.gif’ saved [43/43]
+
+--2026-05-16 05:17:57--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/pb.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001009181801id_/http://www.arika.co.jp/gif/pb.gif [following]
+--2026-05-16 05:17:58--  https://web.archive.org/web/20001009181801id_/http://www.arika.co.jp/gif/pb.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 552 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/pb.gif’
+
+     0K                                                       100% 52.6M=0s
+
+2026-05-16 05:17:59 (52.6 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/pb.gif’ saved [552/552]
+
+--2026-05-16 05:17:59--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/ya_4b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001009235847id_/http://www.arika.co.jp/gif/ya_4b.gif [following]
+--2026-05-16 05:18:00--  https://web.archive.org/web/20001009235847id_/http://www.arika.co.jp/gif/ya_4b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 75 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_4b.gif’
+
+     0K                                                       100% 35.8M=0s
+
+2026-05-16 05:18:01 (35.8 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_4b.gif’ saved [75/75]
+
+--2026-05-16 05:18:01--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/kb.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001009194935id_/http://www.arika.co.jp/gif/kb.gif [following]
+--2026-05-16 05:18:02--  https://web.archive.org/web/20001009194935id_/http://www.arika.co.jp/gif/kb.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 564 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/kb.gif’
+
+     0K                                                       100%  269M=0s
+
+2026-05-16 05:18:03 (269 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/kb.gif’ saved [564/564]
+
+--2026-05-16 05:18:03--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/ya_6b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001010152649id_/http://www.arika.co.jp/gif/ya_6b.gif [following]
+--2026-05-16 05:18:04--  https://web.archive.org/web/20001010152649id_/http://www.arika.co.jp/gif/ya_6b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 67 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_6b.gif’
+
+     0K                                                       100% 31.9M=0s
+
+2026-05-16 05:18:05 (31.9 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_6b.gif’ saved [67/67]
+
+--2026-05-16 05:18:05--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/ya_2b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001010041225id_/http://www.arika.co.jp/gif/ya_2b.gif [following]
+--2026-05-16 05:18:06--  https://web.archive.org/web/20001010041225id_/http://www.arika.co.jp/gif/ya_2b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 78 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_2b.gif’
+
+     0K                                                       100% 74.4M=0s
+
+2026-05-16 05:18:06 (74.4 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_2b.gif’ saved [78/78]
+
+--2026-05-16 05:18:07--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/gif/ya_1b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001010011447id_/http://www.arika.co.jp/gif/ya_1b.gif [following]
+--2026-05-16 05:18:08--  https://web.archive.org/web/20001010011447id_/http://www.arika.co.jp/gif/ya_1b.gif
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 72 [image/gif]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_1b.gif’
+
+     0K                                                       100% 34.3M=0s
+
+2026-05-16 05:18:10 (34.3 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/gif/ya_1b.gif’ saved [72/72]
+
+--2026-05-16 05:18:11--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/prod/ex3_index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001010012037id_/http://www.arika.co.jp/prod/ex3_index.html [following]
+--2026-05-16 05:18:12--  https://web.archive.org/web/20001010012037id_/http://www.arika.co.jp/prod/ex3_index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/ex3_index.html’
+
+     0K ...                                                    30.1M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-16 05:18:12 (30.1 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/ex3_index.html’ saved [3692]
+
+--2026-05-16 05:18:12--  https://web.archive.org/web/20001009182702id_/http://www.arika.co.jp/prod/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20001011153922id_/http://www.arika.co.jp/prod/index.html [following]
+--2026-05-16 05:18:13--  https://web.archive.org/web/20001011153922id_/http://www.arika.co.jp/prod/index.html
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/index.html’
+
+     0K ...                                                     324M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-16 05:18:14 (324 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex3-legacy/.cache/wget/web.archive.org/web/20001009182702id_/http:/www.arika.co.jp/prod/index.html’ saved [3401]
+
+FINISHED --2026-05-16 05:18:14--
+Total wall clock time: 23s
+Downloaded: 11 files, 61K in 0.2s (328 KB/s)

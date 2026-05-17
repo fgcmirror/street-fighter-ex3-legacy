@@ -1,0 +1,517 @@
+<!DOCTYPE HTML>
+
+<html>
+
+<head>
+<meta charset="utf-8">
+<meta name="description" content="株式会社アリカの公式ホームページです。当社は家庭用、業務用、モバイル向けの様々なゲームソフトを開発しています。">
+<meta name="keywords" content="株式会社アリカ,アリカ,ARIKA,ゲーム">
+<title>アリカホームページ</title>
+<link href="main.css" rel="stylesheet" type="text/css">
+<link href="font-awesome.min.css" rel="stylesheet" type="text/css" >
+
+<!--------------------　flexsliderセットアップ　-------------->
+
+<link rel="stylesheet" href="flexslider.css" type="text/css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+<script src="jquery.flexslider.js"></script>
+<script type="text/javascript" charset="utf-8">
+
+$(function(){
+  $('.flexslider').flexslider({
+ 
+    animation: "slide",			/* エフェクトの種類 スライド */
+    pauseOnHover: true,			/* 画像やボタンにマウスオーバーした時にスライドを停止する */
+    slideshowSpeed: 5000,		/* 次の画像に切り替わるまでの時間 5000ミリ秒 */
+    animationSpeed: 500,		/* エフェクトのスピード 500ミリ秒 */
+    easing: 'easeInOutQuart',	/* イージング easeInOutQuart */
+	directionNav: false			/* 両サイドのコントロールボタンの表示設定 */
+
+  });
+});
+</script>
+
+<!--------------------　flexsliderセットアップここまで　------>
+
+</head>
+<body>
+
+<div class="contents">	<!--　コンテンツのセンター表示開始　-->
+
+<!--------------------　ヘッダー　---------------------------->
+
+<div class="header_area">
+
+    <div class="header_block">
+        <div class="header_box">
+        	<div class="logo_box">
+	    	<a href="index.html"><img src="material/arika_logo.png" alt="アリカロゴ"></a> 
+            Official website
+            </div>
+    	</div>
+        
+        <div class="header_link">	<!--　ヘッダー用のリンクスタイル設定開始　-->
+	    <div class="right_textbox4">
+        	<a href="http://www.arika.co.jp/arika_eng/index.html">
+            <i class="fa fa-globe" aria-hidden="true"></i> English</a><br>
+            <br>
+            <a href="notice/notice.html#top">ご利用規約</a> ｜ 
+            <a href="notice/notice.html#anchor1">プライバシーポリシー</a> ｜ 
+            <a href="notice/notice.html#anchor2">お問い合わせ</a>
+        </div>
+        </div>	<!--　ヘッダー用のリンクスタイル設定終了　-->
+        
+    <br clear="both">    
+    </div>
+
+<!--------------------　ドロップメニュー　-------------------->
+
+<ul id="dropmenu">
+
+  <li><a href="#">ニュース</a>
+    <ul>
+      <li><a href="news/news.html">最新のニュース</a></li>
+    </ul>
+  </li>
+  
+  <li><a href="#">ゲーム＆関連製品</a>
+    <ul>
+      <li><a href="game/game.html#top">モバイルコンテンツ</a></li>
+      <li><a href="game/game.html#anchor1">家庭用ゲーム</a></li>
+      <li><a href="game/game.html#anchor2">業務用ゲーム</a></li>
+      <li><a href="game/relatedproducts/relatedproducts.html#top">書籍</a></li>
+      <li><a href="game/relatedproducts/relatedproducts.html#anchor1">音楽＆ドラマCD</a></li>
+      <li><a href="game/relatedproducts/relatedproducts.html#anchor2">DVD＆ビデオ</a></li>
+      <li><a href="game/relatedproducts/relatedproducts.html#anchor3">その他グッズ類</a></li>
+    </ul>
+  </li>
+  
+  <li><a href="#">会社情報</a>
+    <ul>
+      <li><a href="company/company.html#top">社長ご挨拶</a></li>
+      <li><a href="company/company.html#anchor1">会社概要</a></li>
+      <li><a href="company/company_2017.pdf" target="_blank">会社案内のダウンロード　
+      <i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+    </ul>
+  </li>
+  
+  <li><a href="#">採用情報</a>
+    <ul>
+      <li><a href="recruit/recruit.html#top">募集内容</a></li>
+      <li><a href="recruit/recruit.html#anchor1">待遇など</a></li>
+      <li><a href="recruit/recruit.html#anchor2">応募･選考要項について</a></li>
+      <li><a href="recruit/recruit.html#anchor3">採用に関するお問い合わせについて</a></li>
+    </ul>
+  </li> 
+  
+  <li><a href="#">通信販売</a>
+  	<ul>
+      <li><a href="http://arika-game.shop-pro.jp/" target="_blank">
+      ARIKA 公式通販サイト　<i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+  	</ul>
+  </li>
+  
+  <li><a href="#">Special</a>
+    <ul>
+      <li><a href="special/special_wallpaper/wallpaper.html#top">壁紙ダウンロード</a></li>
+      <li><a href="special/special_interview/interview.html#top">インタビュー</a></li>
+    </ul>
+  </li>
+　
+</ul>
+
+<!--------------------　ドロップメニューここまで　-------------------->
+
+</div>　<!--　ヘッダーの表示終了　-->
+
+<!--------------------　コンテンツの表示開始　------------------------------------->
+
+<div id="top"></a>	<!--　トップページのアンカー　-->
+
+<!--------------------　スライドの表示エリア　------------------------>
+
+<div class="flexslider">
+  <ul class="slides">
+	<li><img src="top_page/image_game1.jpg"></li>
+	<li><a href="product/pitapat/index.html" target="_blank"><img src="top_page/image_game2.jpg" ></a></li>
+	<li><a href="http://arika-game.shop-pro.jp/" target="_blank"><img src="top_page/image_game3.jpg"></a></li>
+	<li><a href="special/special_wallpaper/wallpaper.html" target="_blank"><img src="top_page/image_game4.jpg"></a></li>
+  </ul>
+</div>
+
+<!--------------------　スライドの表示エリアここまで　---------------->
+
+<!--------------------　お知らせの表示　------------------------------>
+
+<div class="h_box">
+	<h2 class="h_line1"><i class="fa fa-info-circle fa-lg" aria-hidden="true"></i> お知らせ</h2>
+    <div class="h_textbox">■年末年始休業のお知らせ<br>
+      <br>
+      弊社の年末年始休業は下記の通りとなります。<br>
+      期間中はご迷惑をおかけいたしますが、どうぞよろしくお願いいたします。<br>
+      <br>
+      　年末年始休業：2017年12月29日～2018年1月4日
+    </div>
+</div>
+
+<!--------------------　お知らせの表示エリアここまで　---------------->
+
+<!--------------------　ピックアップ情報の表示　---------------------->
+
+<div class="box1">	<!--　ピックアップと新着を入れる箱　-->
+
+<div class="h_box2">
+	<h2 class="h_line2"><i class="fa fa-check-square-o fa-lg fa-yellow" aria-hidden="true"></i> ピックアップ情報</h2>
+</div>
+
+<div class="h_textbox2">	<!--　ピックアップ情報の枠設定開始　-->
+
+<!--　ここから情報を追加　-->
+
+<div class="left_textbox">
+	<span class="font_bold">■1～2月度の壁紙カレンダーの配布を開始しました!!</span><br>
+  	<br>
+	アリカオリジナル壁紙カレンダーの配布を開始しました。<br>
+  	絵柄は隔月毎に更新して参りますので、どうぞお楽しみに!!<br>
+    <br>
+    <a href="special/special_wallpaper/wallpaper.html">ダウンロードページへ！ </a>
+</div>
+
+<div class="right_textbox2">
+	<img src="special/special_wallpaper/img_calendar/image_2018_01-02.gif" width="180" height="101" style="border:none">
+</div>    
+
+<br clear="both">
+<hr class="hr2">
+
+<div class="left_textbox">
+	<span class="font_bold">■Apple Storeにて「てくてくビート」を好評配信中！</span><br><br>
+    <a href="product/pitapat/index.html" target="_blank">ゲーム紹介ページへ　
+    <i class="fa fa-external-link" aria-hidden="true"></i></a>
+</div> 
+
+<div class="right_textbox2">
+	<img src="top_page/icon_tekuteku.png" style="border:none">
+</div> 
+
+<br clear="both">
+<hr class="hr2">
+
+<div class="left_textbox2">
+	<img src="game/relatedproducts/CD&DVD/packcd_genpei.gif" width="45" height="62">
+</div>
+
+<div class="left_textbox">
+	<span class="font_bold">「源平討魔伝 ～参拾周年記念盤～」
+	の取扱い開始!!</span><br>
+	<br>
+	名作「源平討魔伝」30周年を記念して制作されたCDです。<br>
+	「テクニクビート」の楽曲も収録されています。<br><br>
+	<a href="http://arika-game.shop-pro.jp/" target="_blank">購入はこちらから　
+    <i class="fa fa-external-link" aria-hidden="true"></i></a>
+</div>
+
+<br clear="both">
+
+</div>    <!--　ピックアップ情報の枠設定終了　-->
+
+<!--------------------　ピックアップ情報表示エリアここまで　---------->
+
+<!--------------------　新着情報の表示　------------------------------>
+
+<!--　新着情報の見出しと枠　-->
+<div class="h_box2">
+	<h2 class="h_line3">
+    <i class="fa fa-newspaper-o fa-lg fa-yellow" aria-hidden="true"></i> 新着情報</h2>
+</div>
+
+<div class="h_textbox3">	<!--　新着情報の枠設定開始　-->
+
+<!--　ここから情報を追加　-->
+
+
+    <span class="font_red">2017年12月22日</span><br>
+  	<div class="icon01">WEB</div>
+    <a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">
+    「Special」の内容を更新しました。 </a><br>
+  	<br>
+	オリジナル壁紙カレンダー2018年1-2月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">	
+
+    <span class="font_red">2017年11月16日</span><br>
+  	<div class="icon03">GAME</div>
+    『謎の格闘ゲーム（仮称）』の発売及び正式タイトル名決定のお知らせ<br>
+	<br>
+	『PlayStation®4』にて鋭意開発中の『謎の格闘ゲーム（仮称） 』につきまして、
+    正式タイトル名と正式に発売することが決定いたしましたので、お知らせいたします。<br>
+    <br>
+    タイトル名：<span class="font_red"><span class="text_l">FIGHTING EX LAYER</span>
+    （ファイティング　イーエックス　レイヤー）</span><br>
+	発売予定日：<span class="font_red">2018年度内</span><br>
+	<br>
+	また、12月9日～10日にアメリカ・カリフォルニア州アナハイムで開催される<br>
+	「PlayStation Experience 2017」にて同タイトルの体験版を展示する事が決定いたしました。<br>
+	展示終了後は同タイトル体験版を期間限定にて、日本・アメリカ・欧州にてリリースいたします。<br>
+	<br>
+	・<a href="https://www.playstation.com/en-us/campaigns/2017/playstation-experience/" target="_blank">"PlayStation Experience 2017"公式ホームページ</a>　<br>
+    ・<a href="https://blog.us.playstation.com/2017/11/15/fighting-ex-layer-coming-to-ps4-beta-begins-december-11/" target="_blank">"PlayStation.Blog"掲載記事</a>　<br>
+	<br>
+	■プロモーションムービー<br>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/wM50tyyyoG0" frameborder="0" allowfullscreen></iframe> <br>
+	<br>
+    <br>
+	■スクリーンショット<br>
+	<img src="game/soft_ex/fel_20171115_1500_003.jpg" width="480" height="270"> <br>
+	<img src="game/soft_ex/fel_20171115_1500_000.jpg" width="480" height="270"> <br>
+	<img src="game/soft_ex/fel_20171115_1500_013.jpg" width="480" height="270"> <br>
+	<img src="game/soft_ex/fel_20171115_1500_027.jpg" width="480" height="270"> <br>
+	※画面はすべて開発中の物です。<br>
+	
+
+
+<hr class="hr3">
+
+    <span class="font_red">2017年10月25日</span><br>
+  	<div class="icon01">WEB</div>
+    <a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">
+    「Special」の内容を更新しました。 </a><br>
+  	<br>
+	オリジナル壁紙カレンダー2017年11-12月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">	
+
+    <span class="font_red">2017年10月25日</span><br>
+  	<div class="icon04">SHOP</div>
+    <a href="http://arika-game.shop-pro.jp/" target="_blank" class="font_bold">
+    「通信販売」に商品をを追加いたしました。 </a><br>
+  	<br>
+	「源平討魔伝 ～参拾周年記念盤～」の取扱いを開始しました。<br>
+
+<hr class="hr3">
+
+    <span class="font_red">2017年8月22日</span><br>
+  	<div class="icon01">WEB</div>
+    <a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">
+    「Special」の内容を更新しました。 </a><br>
+  	<br>
+	オリジナル壁紙カレンダー2017年9-10月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">
+    
+
+    この格闘ゲームはEXシリーズの最新作となる予定です。<br>
+    <img src="game/soft_ex/ss154.jpg" width="320" height="180"><br>
+    <br>
+	<br>
+    <div class="icon01">WEB</div>
+    <a href="recruit/recruit.html" target="_top" class="font_bold">
+    「採用情報」の内容を更新しました </a><br>
+  	<br>
+	グラフィックデザイナーの社員募集要項（中途採用）を追加いたしました。<br>
+
+<hr class="hr3">
+
+	<span class="font_red">2017年7月12日</span><br>
+  	<div class="icon05">EVENT</div>
+    <span class="font_bold">『EVO 2017』に出展します</span><br>
+  	<br>
+	株式会社アリカは、2017年7月14日から16日（現地時間）まで、アメリカ　ネバダ州ラスベガスで開催される
+    世界最大級の対戦格闘ゲームイベント『EVO 2017』にブースを出展いたします。<br>
+    <br>
+	当社では、去る2017年4月1日に東京秋葉原にてエイプリルフール企画として1日だけの『謎の対戦格闘ゲーム
+    の対戦会』を実施いたしました所、海外の方々からも熱いエールを多数いただきました。<br>
+	その後、「海外のユーザー様からの『ゲームを体験してみたい』という熱いラブコールに応えたい」との考えから、
+    今回『EVO 2017』でも体験会を実施し、海外のユーザー様にもゲームを実体験して頂きたいと、
+    出展を決断いたしました。<br>
+	<br>
+	体験会は現地時間2017年7月14日(金)と15日(土)の二日間、弊社ブース内にて行います。<br>
+	※3日目は体験会は実施いたしません<br>
+	<br>
+	今回出展する体験版は4月1日のエイプリルフール版に手を加えた物に、新システム『強氣(ごうき)』も
+    試験的に投入しており、特にユーザーの皆様からのご意見を賜りたいと考えております。<br>
+	<br>
+	※アンケートはネット上から行えるよう、考えております。<br>
+	※使用可能キャラは、『ほくと』『カイリ』『ガルダ』の3体を予定しています。<br>
+	※小社な為、体験台は1台しかご用意できません。<br>
+	　誠に申し訳ございませんが、全ての体験希望の皆様に遊んで頂けない場合がございます。<br>
+	※対戦形式で2名ずつプレーをお願いする事になります。
+
+<hr class="hr3">
+
+	<span class="font_red">2017年6月20日</span><br>
+  	<div class="icon01">WEB</div>
+    <a href="special/special_wallpaper/wallpaper.html" target="_top" class="font_bold">
+    「Special」の内容を更新しました。 </a><br>
+  	<br>
+	オリジナル壁紙カレンダー2017年7-8月度分の配布を開始いたしました。<br>
+
+<hr class="hr3">
+
+	<span class="font_red">2017年5月31日</span><br>
+  	<div class="icon01">WEB</div>
+    ホームページをリニューアルしました。<br>
+    
+<hr class="hr3">
+
+
+    これより前の情報は<a href="news/news.html">こちら</a>です。<br>
+    <br>
+
+</div>	<!--　新着情報の枠設定終了　-->  
+
+</div>	<!--　ピックアップと新着を入れる箱終了　-->
+
+<!--------------------　新着情報表示エリアここまで　------------------>
+
+<!-- 曜日によって画像を変えるスクリプト -->   
+
+<div class="right_textbox"> 
+
+	<div class="week">
+
+	<script language="JavaScript">
+ 	<!--
+ 	var ima = new Date();
+ 	var hi = ima.getDay();
+ 	var e = new Array(7);
+ 	e[0] = "<IMG src= 'top_page/image_top1.gif'>";
+ 	e[1] = "<IMG src= 'top_page/image_top2.gif'>";
+ 	e[2] = "<IMG src= 'top_page/image_top3.gif'>";
+ 	e[3] = "<IMG src= 'top_page/image_top4.gif'>";
+ 	e[4] = "<IMG src= 'top_page/image_top5.gif'>";
+ 	e[5] = "<IMG src= 'top_page/image_top6.gif'>";
+ 	e[6] = "<IMG src= 'top_page/image_top7.gif'>"; 
+ 	document.write(""+e[hi]);
+ 	//-->
+ 	</script>
+   
+	</div>
+
+<!-- 曜日によって画像を変えるスクリプト -->
+
+<!--------------------　各種お知らせ　-------------------------------->
+
+	<div class="h_box3">
+	<div class="h_line4"><h_line4>開発スタッフ募集のお知らせ</h_line4></div>
+	</div>
+
+<br clear="both">
+
+	<br>
+	<span class="font_bold">現在、2017年度の下記ゲーム開発スタッフ（正社員）を募集しています。<br>
+	<br>
+	・プログラマー<br>
+	・プランナー<br>
+	・グラフィックデザイナー<br>
+	</span>
+	<br>
+  	応募方法について、詳しくは<a href="recruit/recruit.html">こちら</a>へ<br>
+  	ご応募お待ちしております。<br>
+	<br>
+
+	<div class="h_box3">
+	<div class="h_line4_2"><h_line4>TGMシリーズの画像･動画及びストリーミング配信の
+    際の注意事項について</h_line4_2></div>
+	</div>
+    <br>
+    <br>
+    弊社がリリースしております、TGMシリーズにつきまして、画像・動画・ストリーミング配信を行う際の
+    注意事項をまとめましたので、投稿をお考えのユーザー様はご一読下さい。<br>
+	<br>
+	詳しくは<a href="http://www.arika.co.jp/tgm_g.html" target="_blank">
+    こちら <i class="fa fa-external-link" aria-hidden="true"></i></a> でご確認ください。<br>
+	<br>
+
+	<div class="h_box3">
+	<div class="h_line4_2"><h_line4>ゲーム動画をニコニコ動画に投稿する際の注意事項について</h_line4_2></div>
+	</div>
+    <br>
+    <br>
+    弊社の著作物及び著作物を管理しているゲーム動画をニコニコ動画様に投稿される場合、
+    弊社ルールに基づいてご投稿されますよう、お願いいたします。<br>
+	<br>
+	詳しくは<a href="http://www.arika.co.jp/nico.html" target="_blank">
+    こちら <i class="fa fa-external-link" aria-hidden="true"></i></a> でご確認ください。<br>
+	<br>
+
+</div>	<!--　right_textboxの終了　-->
+
+<br clear="both">
+
+<!--------------------　フッター　------------------------------------>
+
+<div class="footer_link">	<!--　フッター用のリンクスタイル設定開始　-->
+<div class="footer">		<!--　フッターの内容表示開始　-->
+
+	<div class="footer_menu-section">
+    	<span class="font_bold">ニュースリリース</span>
+    	<hr class="hr4">
+    	<a href="news/news.html">・最新のニュース</a><br>
+        <br>
+		<span class="font_bold">通信販売</span><br>
+    	<hr class="hr4">
+    	<a href="http://arika-game.shop-pro.jp/" target="_blank">
+        ・ARIKA 公式通販サイト　<i class="fa fa-external-link" aria-hidden="true"></i></a><br>
+	</div>
+
+	<div class="footer_menu-section">
+    	<span class="font_bold">ゲーム＆関連製品</span>
+        <hr class="hr4">
+    	<a href="game/game.html#top">・モバイルコンテンツ</a><br>
+    	<a href="game/game.html#anchor1">・家庭用ゲーム</a><br>
+		<a href="game/game.html#anchor2">・業務用ゲーム</a><br>
+		<a href="game/relatedproducts/relatedproducts.html#top">・書籍</a><br>
+		<a href="game/relatedproducts/relatedproducts.html#anchor1">・音楽＆ドラマCD</a><br>
+		<a href="game/relatedproducts/relatedproducts.html#anchor2">・DVD＆ビデオ</a><br>
+		<a href="game/relatedproducts/relatedproducts.html#anchor3">・その他グッズ類</a>
+    </div>
+    
+	<div class="footer_menu-section">
+    	<span class="font_bold">会社情報</span>
+        <hr class="hr4">
+    	<a href="company/company.html#top">・社長ご挨拶</a><br>
+    	<a href="company/company.html#anchor1">・会社概要</a><br>
+		<a href="company/company_2017.pdf" target="_blank">・会社案内のダウンロード　
+        <i class="fa fa-external-link" aria-hidden="true"></i></a><br>
+		<br>
+		<span class="font_bold">採用情報</span>
+    	<hr class="hr4">
+    	<a href="recruit/recruit.html#top">・募集内容<br>
+    </div>       
+
+	<div class="footer_menu-section">
+    	<span class="font_bold">Special</span>
+        <hr class="hr4">
+    	<a href="special/special_wallpaper/wallpaper.html#top">・壁紙ダウンロード</a><br>
+    	<a href="special/special_interview/interview.html#top">・インタビュー</a><br>
+		<br>
+		<span class="font_bold">このサイトについて</span>
+    	<hr class="hr4">
+		<a href="notice/notice.html#top">・ご利用規約</a><br>
+		<a href="notice/notice.html#anchor1">・プライバシーポリシー</a><br>
+		<a href="notice/notice.html#anchor2">・お問い合わせ</a></div>       
+
+<br clear="left"><!--　各リンク先の表示ここまで　-->
+
+<div class="footer_menu-section2">	<!--　TOP･HOMEリンク用の設定　-->
+<p class="font_right"><a href="#top"><i class="fa fa-arrow-up" aria-hidden="true"></i> TOP　</a><br>
+</div>
+
+	<div class="footer_copyright">	<!--　コピーライト表記　-->
+    ©ARIKA CO.,LTD. ALL RIGHTS RESERVED.</div>
+
+</div>	<!--　フッターの内容表示終了　-->
+</div>	<!--　フッター用のリンクスタイル設定終了　-->
+
+<!--------------------　フッターここまで　---------------------------->
+
+</div>	<!--　コンテンツのセンター表示完了　-->
+
+<!--------------------　コンテンツの表示終了　------------------------------------->
+
+
+
+</body>
+
+</html>

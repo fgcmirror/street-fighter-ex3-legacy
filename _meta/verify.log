@@ -1,1901 +1,1824 @@
-2026-05-16 05:34:36 URL:http://localhost:50316/ [3814/3814] -> "localhost:50316/index.html.tmp.tmp" [1]
-http://localhost:50316/robots.txt:
-2026-05-16 05:34:36 ERROR 404: File not found.
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/bg.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ [3814/3814] -> "localhost:64569/index.html.tmp.tmp" [1]
+http://localhost:64569/robots.txt:
+2026-05-16 22:56:16 ERROR 404: File not found.
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/bg.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/prod_bu.gif:
+http://localhost:64569/gif/prod_bu.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/prod_b.gif:
+http://localhost:64569/gif/prod_b.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/fl_story.html [3056/3056] -> "localhost:50316/fl_story.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tetindex.html [4307/4307] -> "localhost:50316/tetindex.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2index.html [6233/6233] -> "localhost:50316/ex2index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex04.html [5666/5666] -> "localhost:50316/sfex04.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex03.html [3562/3562] -> "localhost:50316/sfex03.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex01.html [260/260] -> "localhost:50316/sfex01.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex00.html [3407/3407] -> "localhost:50316/sfex00.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/main.html [6387/6387] -> "localhost:50316/main.html.tmp.tmp" [1]
-http://localhost:50316/menu.html:
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_story.html [3056/3056] -> "localhost:64569/fl_story.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tetindex.html [4307/4307] -> "localhost:64569/tetindex.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2index.html [6233/6233] -> "localhost:64569/ex2index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex04.html [5666/5666] -> "localhost:64569/sfex04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex03.html [3562/3562] -> "localhost:64569/sfex03.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex01.html [260/260] -> "localhost:64569/sfex01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex00.html [3407/3407] -> "localhost:64569/sfex00.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/main.html [6387/6387] -> "localhost:64569/main.html.tmp.tmp" [1]
+http://localhost:64569/menu.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flbg.gif:
+http://localhost:64569/gif/flbg.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/fl_slogo%7F.gif:
+http://localhost:64569/gif/fl_slogo%7F.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/empty.gif 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/empty.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL:http://localhost:50316/index.html [3814/3814] -> "localhost:50316/index.html.tmp.tmp" [1]
-http://localhost:50316/gif/tetrlogo.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/index.html [3814/3814] -> "localhost:64569/index.html.tmp.tmp" [1]
+http://localhost:64569/gif/tetrlogo.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_09.html [8211/8211] -> "localhost:50316/tet_09.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_blue.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_09.html [8211/8211] -> "localhost:64569/tet_09.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_blue.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_10.html [3081/3081] -> "localhost:50316/tet_10.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_01.html [3890/3890] -> "localhost:50316/tet_01.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_org.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_10.html [3081/3081] -> "localhost:64569/tet_10.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_01.html [3890/3890] -> "localhost:64569/tet_01.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_org.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_02.html [5169/5169] -> "localhost:50316/tet_02.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_pap.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_02.html [5169/5169] -> "localhost:64569/tet_02.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_pap.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_03.html [5522/5522] -> "localhost:50316/tet_03.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_cyan.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_03.html [5522/5522] -> "localhost:64569/tet_03.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_cyan.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_04.html [3200/3200] -> "localhost:50316/tet_04.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_grn.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_04.html [3200/3200] -> "localhost:64569/tet_04.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_grn.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_05.html [5304/5304] -> "localhost:50316/tet_05.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_red.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_05.html [5304/5304] -> "localhost:64569/tet_05.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_red.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_07.html [6368/6368] -> "localhost:50316/tet_07.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_06.html [5417/5417] -> "localhost:50316/tet_06.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_08.html [3896/3896] -> "localhost:50316/tet_08.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev02.html [4937/4937] -> "localhost:50316/tet_ev02.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_yew.gif:
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_07.html [6368/6368] -> "localhost:64569/tet_07.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_06.html [5417/5417] -> "localhost:64569/tet_06.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_08.html [3896/3896] -> "localhost:64569/tet_08.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev02.html [4937/4937] -> "localhost:64569/tet_ev02.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_yew.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev30.html [2393/2393] -> "localhost:50316/tet_ev30.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev04.html [2401/2401] -> "localhost:50316/tet_ev04.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2logo2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_ind1.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch01.html [4747/4747] -> "localhost:50316/ex2_ch01.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2_ind2.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch02.html [5287/5287] -> "localhost:50316/ex2_ch02.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch03.html [4939/4939] -> "localhost:50316/ex2_ch03.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch04.html [5417/5417] -> "localhost:50316/ex2_ch04.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch05.html [4338/4338] -> "localhost:50316/ex2_ch05.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch06.html [4024/4024] -> "localhost:50316/ex2_ch06.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ch07.html [4047/4047] -> "localhost:50316/ex2_ch07.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy01.html [4566/4566] -> "localhost:50316/ex2_sy01.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2_ind3.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy02.html [4040/4040] -> "localhost:50316/ex2_sy02.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy03.html [4062/4062] -> "localhost:50316/ex2_sy03.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy04.html [2974/2974] -> "localhost:50316/ex2_sy04.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2_ind4.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ry.html [2219/2219] -> "localhost:50316/ex2_c_ry.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ke.html [2219/2219] -> "localhost:50316/ex2_c_ke.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ch.html [2388/2388] -> "localhost:50316/ex2_c_ch.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_gu.html [2218/2218] -> "localhost:50316/ex2_c_gu.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_za.html [2790/2790] -> "localhost:50316/ex2_c_za.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_dh.html [2533/2533] -> "localhost:50316/ex2_c_dh.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_bl.html [2408/2408] -> "localhost:50316/ex2_c_bl.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ba.html [2680/2680] -> "localhost:50316/ex2_c_ba.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ho.html [2699/2699] -> "localhost:50316/ex2_c_ho.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_dd.html [2234/2234] -> "localhost:50316/ex2_c_dd.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_cj.html [2442/2442] -> "localhost:50316/ex2_c_cj.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_sk.html [2543/2543] -> "localhost:50316/ex2_c_sk.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ha.html [2219/2219] -> "localhost:50316/ex2_c_ha.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_sh.html [2553/2553] -> "localhost:50316/ex2_c_sh.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_ka.html [2219/2219] -> "localhost:50316/ex2_c_ka.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_sd.html [2219/2219] -> "localhost:50316/ex2_c_sd.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_gr.html [2220/2220] -> "localhost:50316/ex2_c_gr.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_c_na.html [2221/2221] -> "localhost:50316/ex2_c_na.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex05.html [1944/1944] -> "localhost:50316/sfex05.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2_ind5.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex06.html [2218/2218] -> "localhost:50316/sfex06.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex07.html [2424/2424] -> "localhost:50316/sfex07.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex08.html [2393/2393] -> "localhost:50316/sfex08.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex09.html [2224/2224] -> "localhost:50316/sfex09.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex10.html [2159/2159] -> "localhost:50316/sfex10.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2_ind6.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ev04.html [12095/12095] -> "localhost:50316/ex2_ev04.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2ex3_0.html [7411/7411] -> "localhost:50316/ex2ex3_0.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2ex1.html [2472/2472] -> "localhost:50316/ex2ex1.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2ex2.html [3224/3224] -> "localhost:50316/ex2ex2.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ev03.html [4089/4089] -> "localhost:50316/ex2_ev03.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ev02.html [4570/4570] -> "localhost:50316/ex2_ev02.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_ev01.html [7349/7349] -> "localhost:50316/ex2_ev01.html.tmp.tmp" [1]
-http://localhost:50316/gif/sakurabg.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex_alogo.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/exa_saku.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/exa_dhal.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/psak.html [10926/10926] -> "localhost:50316/psak.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/psak_r.html [6831/6831] -> "localhost:50316/psak_r.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/pdha.html [17998/17998] -> "localhost:50316/pdha.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/pdha_r.html [10668/10668] -> "localhost:50316/pdha_r.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/sfex01_1.html [1340/1340] -> "localhost:50316/sfex01_1.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/commandex.html [253/253] -> "localhost:50316/commandex.html.tmp.tmp" [1]
-http://localhost:50316/gif/hokutobg.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/skr-eh_index.html [2189/2189] -> "localhost:50316/skr-eh_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex3_index.html [3926/3926] -> "localhost:50316/ex3_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/scm_index.html [2372/2372] -> "localhost:50316/scm_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/skr_index.html [2888/2888] -> "localhost:50316/skr_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2p_index.html [2760/2760] -> "localhost:50316/ex2p_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/fl_index.html [280/280] -> "localhost:50316/fl_index.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/blue.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev30.html [2393/2393] -> "localhost:64569/tet_ev30.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev04.html [2401/2401] -> "localhost:64569/tet_ev04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2logo2.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/tet_20g1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_big1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_rev1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_mon1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_tls1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_uki1.gif%7F:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ur1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ur2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ur3.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/orange.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet01_1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/paple.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_irs1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_irs2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_grs.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_zen.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/cyan.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_04.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_05.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_06.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet03_07.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/green.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet04_01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet04_02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/red.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i011.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i021.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i022.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i031.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i041.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i04.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i042.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i043.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i05.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i051.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i11.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i111.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i112.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i121.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i12.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i122.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i123.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i13.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i131.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i132.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i141.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i14.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i142.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i143.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i15.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i151.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i152.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i16.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i161.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i162.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i06.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i061.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i062.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i07.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i071.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i072.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i08.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i081.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i082.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i09.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i091.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i101.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i10.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i102.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i103.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i171.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i17.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i172.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i173.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i181.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i18.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i182.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_i183.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev21.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev22.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev23.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/fl_ex2_0.html [1551/1551] -> "localhost:50316/fl_ex2_0.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_ev30.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev31.html [5494/5494] -> "localhost:50316/tet_ev31.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev32.html [4547/4547] -> "localhost:50316/tet_ev32.html.tmp.tmp" [1]
-2026-05-16 05:34:36 URL:http://localhost:50316/tet_ev33.html [4713/4713] -> "localhost:50316/tet_ev33.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_ev41.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_ryu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ry.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_ken.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ke.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_chun.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ch.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_guil.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_gu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_zang.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_za.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_dhal.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_dh.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_blan.gif 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind1.jpg 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/ex2_n_bl.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_balr.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch01.html [4747/4747] -> "localhost:64569/ex2_ch01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind2.jpg 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/ex2_n_ba.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_hoku.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ho.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_dark.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_dd.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_jack.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ja.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_skul.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_sk.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_haya.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ha.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_shar.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_sh.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_kair.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ka.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_shge.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_sg.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_garu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_ga.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_nana.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_n_na.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex_na.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2exsar.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2exa01.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy12.html [4986/4986] -> "localhost:50316/ex2_sy12.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2cb_na.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2cb01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2cb02.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL:http://localhost:50316/ex2_sy22.html [4104/4104] -> "localhost:50316/ex2_sy22.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2sc01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sc02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sc03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sc_na.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2gb01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2gb02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2gb04.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2gb_na.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ry1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ke1.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ch1.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch02.html [5287/5287] -> "localhost:64569/ex2_ch02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch03.html [4939/4939] -> "localhost:64569/ex2_ch03.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch04.html [5417/5417] -> "localhost:64569/ex2_ch04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch05.html [4338/4338] -> "localhost:64569/ex2_ch05.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch06.html [4024/4024] -> "localhost:64569/ex2_ch06.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ch07.html [4047/4047] -> "localhost:64569/ex2_ch07.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy01.html [4566/4566] -> "localhost:64569/ex2_sy01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind3.jpg 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ch2.jpg 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy02.html [4040/4040] -> "localhost:64569/ex2_sy02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy03.html [4062/4062] -> "localhost:64569/ex2_sy03.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy04.html [2974/2974] -> "localhost:64569/ex2_sy04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind4.jpg 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/ex2_c_gu1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_za1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_za2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_za3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_dh1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_dh2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_dh3.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_bl1.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ry.html [2219/2219] -> "localhost:64569/ex2_c_ry.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ke.html [2219/2219] -> "localhost:64569/ex2_c_ke.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ch.html [2388/2388] -> "localhost:64569/ex2_c_ch.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_gu.html [2218/2218] -> "localhost:64569/ex2_c_gu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_za.html [2790/2790] -> "localhost:64569/ex2_c_za.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_dh.html [2533/2533] -> "localhost:64569/ex2_c_dh.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_bl.html [2408/2408] -> "localhost:64569/ex2_c_bl.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ba.html [2680/2680] -> "localhost:64569/ex2_c_ba.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ho.html [2699/2699] -> "localhost:64569/ex2_c_ho.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_dd.html [2234/2234] -> "localhost:64569/ex2_c_dd.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_cj.html [2442/2442] -> "localhost:64569/ex2_c_cj.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_sk.html [2543/2543] -> "localhost:64569/ex2_c_sk.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ha.html [2219/2219] -> "localhost:64569/ex2_c_ha.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_sh.html [2553/2553] -> "localhost:64569/ex2_c_sh.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_ka.html [2219/2219] -> "localhost:64569/ex2_c_ka.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_sd.html [2219/2219] -> "localhost:64569/ex2_c_sd.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_gr.html [2220/2220] -> "localhost:64569/ex2_c_gr.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_c_na.html [2221/2221] -> "localhost:64569/ex2_c_na.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex05.html [1944/1944] -> "localhost:64569/sfex05.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind5.jpg 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_bl2.jpg 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex06.html [2218/2218] -> "localhost:64569/sfex06.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex07.html [2424/2424] -> "localhost:64569/sfex07.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex08.html [2393/2393] -> "localhost:64569/sfex08.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex09.html [2224/2224] -> "localhost:64569/sfex09.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex10.html [2159/2159] -> "localhost:64569/sfex10.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ind6.jpg 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ba1.gif 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ev04.html [12095/12095] -> "localhost:64569/ex2_ev04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex3_0.html [7411/7411] -> "localhost:64569/ex2ex3_0.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex1.html [2472/2472] -> "localhost:64569/ex2ex1.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex2.html [3224/3224] -> "localhost:64569/ex2ex2.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ev03.html [4089/4089] -> "localhost:64569/ex2_ev03.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ev02.html [4570/4570] -> "localhost:64569/ex2_ev02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_ev01.html [7349/7349] -> "localhost:64569/ex2_ev01.html.tmp.tmp" [1]
+http://localhost:64569/gif/sakurabg.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex_alogo.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/exa_saku.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/exa_dhal.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/psak.html [10926/10926] -> "localhost:64569/psak.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/psak_r.html [6831/6831] -> "localhost:64569/psak_r.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pdha.html [17998/17998] -> "localhost:64569/pdha.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pdha_r.html [10668/10668] -> "localhost:64569/pdha_r.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/sfex01_1.html [1340/1340] -> "localhost:64569/sfex01_1.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/commandex.html [253/253] -> "localhost:64569/commandex.html.tmp.tmp" [1]
+http://localhost:64569/gif/hokutobg.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/skr-eh_index.html [2189/2189] -> "localhost:64569/skr-eh_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_index.html [3926/3926] -> "localhost:64569/ex3_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/scm_index.html [2372/2372] -> "localhost:64569/scm_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_index.html [2888/2888] -> "localhost:64569/skr_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_index.html [2760/2760] -> "localhost:64569/ex2p_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_index.html [280/280] -> "localhost:64569/fl_index.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/blue.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ba2.jpg 200 OK
+http://localhost:64569/gif/tet_20g1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_big1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_rev1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_mon1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_tls1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_uki1.gif%7F:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ur1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ur2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ur3.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/orange.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet01_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/paple.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_irs1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_irs2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_grs.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_zen.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/cyan.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_03.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_04.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_05.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_06.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet03_07.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/green.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet04_01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet04_02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/red.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i011.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i021.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i022.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i031.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i03.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i041.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i04.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i042.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i043.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i05.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i051.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i11.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i111.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i112.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i121.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i12.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i122.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i123.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i13.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i131.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i132.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i141.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i14.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i142.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i143.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i15.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i151.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i152.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i16.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i161.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i162.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i06.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i061.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i062.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i07.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i071.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i072.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i08.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i081.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i082.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i09.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i091.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i101.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i10.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i102.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i103.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i171.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i17.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i172.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i173.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i181.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i18.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i182.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_i183.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev21.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev22.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev23.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_ex2_0.html [1551/1551] -> "localhost:64569/fl_ex2_0.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_ev30.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev31.html [5494/5494] -> "localhost:64569/tet_ev31.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev32.html [4547/4547] -> "localhost:64569/tet_ev32.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/tet_ev33.html [4713/4713] -> "localhost:64569/tet_ev33.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_ev41.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ryu.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ba3.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ry.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_ba4.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ken.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/ex2_c_ho1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ho2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ho3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ho4.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:36 URL: http://localhost:50316/gif/ex2_c_dd1.gif 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ke.gif 200 OK
 unlink: No such file or directory
-No data received.
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/ex2_c_cj1.gif 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_chun.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/ex2_c_cj2.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ch.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/ex2_c_sk1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sk2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sk3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ha1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sh1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sh2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sh3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_ka1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_sd1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_gr1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_c_na1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2logo_1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2op01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2op120.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2op160.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2g1120.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2g1120.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2g1120m.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sh120.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sh120.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2sh120m.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ch120.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ch120.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ch120m.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ryu.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ryu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ryu_m.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2hkt.mov:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2hkt.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2hkt_m.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2_ev41.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2ex3.html [2653/2653] -> "localhost:50316/ex2ex3.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2ex3_1.html [2755/2755] -> "localhost:50316/ex2ex3_1.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2ex1_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex1_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex1_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex1_4.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2ex1_1.html [3692/3692] -> "localhost:50316/ex2ex1_1.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2ex1_0.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex2_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex2_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex2_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev03_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev03_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev03_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev02_2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev02_3.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_4.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_6.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_7.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ev01_8.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/p.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/k.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_4.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_6.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_3.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_9.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_8.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_7.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/menu_ex.html [1729/1729] -> "localhost:50316/menu_ex.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/main_ex.html [1323/1323] -> "localhost:50316/main_ex.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_ind01.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_guil.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_ind02.jpg 200 OK
+http://localhost:64569/gif/ex2_n_gu.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_zang.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_ind03.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_za.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_ind04.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_dhal.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/skr_mark.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/eh_01.html [4779/4779] -> "localhost:50316/eh_01.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/eh_02.html [5693/5693] -> "localhost:50316/eh_02.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_ryu.html [6759/6759] -> "localhost:50316/ex3_ryu.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_ken.html [6930/6930] -> "localhost:50316/ex3_ken.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_chu.html [7467/7467] -> "localhost:50316/ex3_chu.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_gai.html [6301/6301] -> "localhost:50316/ex3_gai.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_zng.html [6807/6807] -> "localhost:50316/ex3_zng.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_blk.html [6555/6555] -> "localhost:50316/ex3_blk.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_dhl.html [7212/7212] -> "localhost:50316/ex3_dhl.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_bal.html [7634/7634] -> "localhost:50316/ex3_bal.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_jck.html [7620/7620] -> "localhost:50316/ex3_jck.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_doc.html [6776/6776] -> "localhost:50316/ex3_doc.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_ska.html [7919/7919] -> "localhost:50316/ex3_ska.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_hkt.html [12605/12605] -> "localhost:50316/ex3_hkt.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_sha.html [8598/8598] -> "localhost:50316/ex3_sha.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_nns.html [7413/7413] -> "localhost:50316/ex3_nns.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_skr.html [6649/6649] -> "localhost:50316/ex3_skr.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_sag.html [7025/7025] -> "localhost:50316/ex3_sag.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_veg.html [6466/6466] -> "localhost:50316/ex3_veg.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_grd.html [7898/7898] -> "localhost:50316/ex3_grd.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_sdg.html [7113/7113] -> "localhost:50316/ex3_sdg.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_kir.html [7070/7070] -> "localhost:50316/ex3_kir.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_pul.html [6768/6768] -> "localhost:50316/ex3_pul.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_are.html [8771/8771] -> "localhost:50316/ex3_are.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_dru.html [5844/5844] -> "localhost:50316/ex3_dru.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_ros.html [6841/6841] -> "localhost:50316/ex3_ros.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_veg2.html [7541/7541] -> "localhost:50316/ex3_veg2.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_sy01.html [5617/5617] -> "localhost:50316/ex3_sy01.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_ex01.html [11794/11794] -> "localhost:50316/ex3_ex01.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex3_index.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_bg.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_logo.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/scm_01.html [3890/3890] -> "localhost:50316/scm_01.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/scm_02.html [6055/6055] -> "localhost:50316/scm_02.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/scm_ex1.html [8126/8126] -> "localhost:50316/scm_ex1.html.tmp.tmp" [1]
-http://localhost:50316/gif/skr_bg.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_logo.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/skr_01.html [6315/6315] -> "localhost:50316/skr_01.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/skr_02.html [5431/5431] -> "localhost:50316/skr_02.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/skr_03.html [6380/6380] -> "localhost:50316/skr_03.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/skr_04.html [3013/3013] -> "localhost:50316/skr_04.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/skr_05.html [4270/4270] -> "localhost:50316/skr_05.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex2plogo0.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_ryu.html [7004/7004] -> "localhost:50316/ex2p_ryu.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_ken.html [7176/7176] -> "localhost:50316/ex2p_ken.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_chu.html [7364/7364] -> "localhost:50316/ex2p_chu.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_gai.html [6356/6356] -> "localhost:50316/ex2p_gai.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_doc.html [7057/7057] -> "localhost:50316/ex2p_doc.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_ska.html [8853/8853] -> "localhost:50316/ex2p_ska.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_hkt.html [8447/8447] -> "localhost:50316/ex2p_hkt.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_zng.html [7298/7298] -> "localhost:50316/ex2p_zng.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_blk.html [6774/6774] -> "localhost:50316/ex2p_blk.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_bal.html [7333/7333] -> "localhost:50316/ex2p_bal.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_dhl.html [7797/7797] -> "localhost:50316/ex2p_dhl.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_jck.html [8246/8246] -> "localhost:50316/ex2p_jck.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_sha.html [7713/7713] -> "localhost:50316/ex2p_sha.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_nns.html [7672/7672] -> "localhost:50316/ex2p_nns.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_are.html [8580/8580] -> "localhost:50316/ex2p_are.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_ros.html [7587/7587] -> "localhost:50316/ex2p_ros.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_sag.html [7259/7259] -> "localhost:50316/ex2p_sag.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_veg.html [6246/6246] -> "localhost:50316/ex2p_veg.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_pul.html [7431/7431] -> "localhost:50316/ex2p_pul.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_dru.html [5605/5605] -> "localhost:50316/ex2p_dru.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_sdg.html [7800/7800] -> "localhost:50316/ex2p_sdg.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_grd.html [7733/7733] -> "localhost:50316/ex2p_grd.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/ex2p_kir.html [8168/8168] -> "localhost:50316/ex2p_kir.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/gomen990702.html [1597/1597] -> "localhost:50316/gomen990702.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_menu.html [1888/1888] -> "localhost:50316/fl_menu.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_main.html [3073/3073] -> "localhost:50316/fl_main.html.tmp.tmp" [1]
-http://localhost:50316/gif/flex2_00.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_ex2_1.html [4249/4249] -> "localhost:50316/fl_ex2_1.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_ex2_2.html [3733/3733] -> "localhost:50316/fl_ex2_2.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_ex2_3.html [3168/3168] -> "localhost:50316/fl_ex2_3.html.tmp.tmp" [1]
-http://localhost:50316/gif/tet_ev31.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev32.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev33.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev34.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev35.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev36.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev37.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev38.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev39.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev3a.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev3b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev3c.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev3d.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/tet_ev3e.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/%7Ftet_ev3f.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/%7Ftet_ev3g.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/%7Ftet_ev3h.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/%7Ftet_ev3i.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/%7Ftet_ev3j.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex04.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex05.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex06.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex07.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex08.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2exs01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex09.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2exs02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2exs03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2scb01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2tcb01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2cb03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2scb04.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2tcb02.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2cbr01.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2scb06.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2tcb03.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_4.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_5.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_6.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2ex3_0.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pryu.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pken.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pcyun.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pguil.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pzang.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/phokuto.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/psuka.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pdoku.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/ppuru.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pcura.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pkai.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/paren.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pbure.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pdara.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pgouki.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pvega.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pgaruda.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/psryu.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pbhokuto.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pbeta.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pganma.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/pseacret.html:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_logo.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_dh.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh01-01.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_blan.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh01-02.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_bl.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh01-03.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_balr.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_01.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ba.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_02.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_hoku.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_03.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ho.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/eh_02_04.jpg:
+http://localhost:64569/gif/ex2_dark.gif:
 Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_05.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_dd.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_06.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_jack.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_07.jpg 200 OK
+http://localhost:64569/gif/ex2_n_ja.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_skul.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/eh_02_08.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/eh_02_09.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_sk.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/pb.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/kb.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_4b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_6b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_2b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_3b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_1b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_8b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_9b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_4.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_5.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex3_sy01_6.jpg:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/ex3_sy02.html [6018/6018] -> "localhost:50316/ex3_sy02.html.tmp.tmp" [1]
-http://localhost:50316/gif/ex3_ex01.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/smc_logos.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_n.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_s.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_02_1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_02_2.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/scm_02_3.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/card/s2.html [642/642] -> "localhost:50316/card/s2.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_s2.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_haya.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/s3.html [915/915] -> "localhost:50316/card/s3.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_s3.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ha.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/s1.html [875/875] -> "localhost:50316/card/s1.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_s1.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_shar.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/s4.html [527/527] -> "localhost:50316/card/s4.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_s4.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_sh.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a03.html [546/546] -> "localhost:50316/card/a03.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_03.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_kair.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a11.html [758/758] -> "localhost:50316/card/a11.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_11.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ka.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a02.html [879/879] -> "localhost:50316/card/a02.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_02.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_shge.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a10.html [991/991] -> "localhost:50316/card/a10.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_10.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_sg.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a15.html [608/608] -> "localhost:50316/card/a15.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_15.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_garu.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a08.html [765/765] -> "localhost:50316/card/a08.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_08.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_ga.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a13.html [572/572] -> "localhost:50316/card/a13.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_13.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_nana.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a14.html [869/869] -> "localhost:50316/card/a14.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_14.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_n_na.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a07.html [683/683] -> "localhost:50316/card/a07.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_07.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex_na.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a12.html [792/792] -> "localhost:50316/card/a12.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_12.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2exsar.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a09.html [632/632] -> "localhost:50316/card/a09.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_09.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2exa01.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a04.html [572/572] -> "localhost:50316/card/a04.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_04.jpg 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy12.html [4986/4986] -> "localhost:64569/ex2_sy12.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2cb_na.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a06.html [728/728] -> "localhost:50316/card/a06.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_06.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2cb01.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a01.html [680/680] -> "localhost:50316/card/a01.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_01.jpg 200 OK
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2cb02.gif 200 OK
 unlink: No such file or directory
-2026-05-16 05:34:37 URL:http://localhost:50316/card/a05.html [791/791] -> "localhost:50316/card/a05.html.tmp.tmp" [1]
-2026-05-16 05:34:37 URL: http://localhost:50316/gif/clow_05.jpg 200 OK
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2_sy22.html [4104/4104] -> "localhost:64569/ex2_sy22.html.tmp.tmp" [1]
+http://localhost:64569/gif/ex2sc01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2sc02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2sc03.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2sc_na.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2gb01.gif 200 OK
 unlink: No such file or directory
-http://localhost:50316/gif/skr_logos.gif:
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2gb02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2gb04.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2gb_na.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ry1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ke1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ch1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ch2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_gu1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_za1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_za2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_za3.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2_c_dh1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2_c_dh2.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_dh3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_bl1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_bl2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ba1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ba2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ba3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ba4.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2_c_ho1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2_c_ho2.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2_c_ho3.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ho4.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_dd1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_cj1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_cj2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sk1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sk2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sk3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ha1.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2_c_sh1.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sh2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sh3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_ka1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_sd1.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2_c_gr1.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_c_na1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2logo_1.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2op01.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2op120.mov:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2op160.mov:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2g1120.mov 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2g1120.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2g1120m.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2sh120.mov:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2sh120.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2sh120m.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ch120.mov:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ch120.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ch120m.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2ryu.mov:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ryu.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ryu_m.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2hkt.mov:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2hkt.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2hkt_m.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2_ev41.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex3.html [2653/2653] -> "localhost:64569/ex2ex3.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex3_1.html [2755/2755] -> "localhost:64569/ex2ex3_1.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex1_1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex1_2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex1_3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex1_4.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2ex1_1.html [3692/3692] -> "localhost:64569/ex2ex1_1.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex1_0.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex2_1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex2_2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex2_3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev03_1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev03_2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev03_3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev02_2.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev02_3.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev01_1.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2ev01_2.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev01_4.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev01_6.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev01_7.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ev01_8.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/p.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/k.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_4.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_6.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_3.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_9.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_8.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_7.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/menu_ex.html [1729/1729] -> "localhost:64569/menu_ex.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/main_ex.html [1323/1323] -> "localhost:64569/main_ex.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_ind01.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_ind02.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_ind03.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_ind04.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/skr_mark.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/eh_01.html [4779/4779] -> "localhost:64569/eh_01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/eh_02.html [5693/5693] -> "localhost:64569/eh_02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_ryu.html [6759/6759] -> "localhost:64569/ex3_ryu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_ken.html [6930/6930] -> "localhost:64569/ex3_ken.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_chu.html [7467/7467] -> "localhost:64569/ex3_chu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_gai.html [6301/6301] -> "localhost:64569/ex3_gai.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_zng.html [6807/6807] -> "localhost:64569/ex3_zng.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_blk.html [6555/6555] -> "localhost:64569/ex3_blk.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_dhl.html [7212/7212] -> "localhost:64569/ex3_dhl.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_bal.html [7634/7634] -> "localhost:64569/ex3_bal.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_jck.html [7620/7620] -> "localhost:64569/ex3_jck.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_doc.html [6776/6776] -> "localhost:64569/ex3_doc.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_ska.html [7919/7919] -> "localhost:64569/ex3_ska.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_hkt.html [12605/12605] -> "localhost:64569/ex3_hkt.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_sha.html [8598/8598] -> "localhost:64569/ex3_sha.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_nns.html [7413/7413] -> "localhost:64569/ex3_nns.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_skr.html [6649/6649] -> "localhost:64569/ex3_skr.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_sag.html [7025/7025] -> "localhost:64569/ex3_sag.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_veg.html [6466/6466] -> "localhost:64569/ex3_veg.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_grd.html [7898/7898] -> "localhost:64569/ex3_grd.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_sdg.html [7113/7113] -> "localhost:64569/ex3_sdg.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_kir.html [7070/7070] -> "localhost:64569/ex3_kir.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_pul.html [6768/6768] -> "localhost:64569/ex3_pul.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_are.html [8771/8771] -> "localhost:64569/ex3_are.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_dru.html [5844/5844] -> "localhost:64569/ex3_dru.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_ros.html [6841/6841] -> "localhost:64569/ex3_ros.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_veg2.html [7541/7541] -> "localhost:64569/ex3_veg2.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_sy01.html [5617/5617] -> "localhost:64569/ex3_sy01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_ex01.html [11794/11794] -> "localhost:64569/ex3_ex01.html.tmp.tmp" [1]
+http://localhost:64569/gif/ex3_index.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_bg.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_logo.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/scm_01.html [3890/3890] -> "localhost:64569/scm_01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/scm_02.html [6055/6055] -> "localhost:64569/scm_02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/scm_ex1.html [8126/8126] -> "localhost:64569/scm_ex1.html.tmp.tmp" [1]
+http://localhost:64569/gif/skr_bg.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_logo.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_01.html [6315/6315] -> "localhost:64569/skr_01.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_02.html [5431/5431] -> "localhost:64569/skr_02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_03.html [6380/6380] -> "localhost:64569/skr_03.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_04.html [3013/3013] -> "localhost:64569/skr_04.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/skr_05.html [4270/4270] -> "localhost:64569/skr_05.html.tmp.tmp" [1]
+http://localhost:64569/gif/ex2plogo0.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_ryu.html [7004/7004] -> "localhost:64569/ex2p_ryu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_ken.html [7176/7176] -> "localhost:64569/ex2p_ken.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_chu.html [7364/7364] -> "localhost:64569/ex2p_chu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_gai.html [6356/6356] -> "localhost:64569/ex2p_gai.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_doc.html [7057/7057] -> "localhost:64569/ex2p_doc.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_ska.html [8853/8853] -> "localhost:64569/ex2p_ska.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_hkt.html [8447/8447] -> "localhost:64569/ex2p_hkt.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_zng.html [7298/7298] -> "localhost:64569/ex2p_zng.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_blk.html [6774/6774] -> "localhost:64569/ex2p_blk.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_bal.html [7333/7333] -> "localhost:64569/ex2p_bal.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_dhl.html [7797/7797] -> "localhost:64569/ex2p_dhl.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_jck.html [8246/8246] -> "localhost:64569/ex2p_jck.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_sha.html [7713/7713] -> "localhost:64569/ex2p_sha.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_nns.html [7672/7672] -> "localhost:64569/ex2p_nns.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_are.html [8580/8580] -> "localhost:64569/ex2p_are.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_ros.html [7587/7587] -> "localhost:64569/ex2p_ros.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_sag.html [7259/7259] -> "localhost:64569/ex2p_sag.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_veg.html [6246/6246] -> "localhost:64569/ex2p_veg.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_pul.html [7431/7431] -> "localhost:64569/ex2p_pul.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_dru.html [5605/5605] -> "localhost:64569/ex2p_dru.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_sdg.html [7800/7800] -> "localhost:64569/ex2p_sdg.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_grd.html [7733/7733] -> "localhost:64569/ex2p_grd.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ex2p_kir.html [8168/8168] -> "localhost:64569/ex2p_kir.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/gomen990702.html [1597/1597] -> "localhost:64569/gomen990702.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_menu.html [1888/1888] -> "localhost:64569/fl_menu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_main.html [3073/3073] -> "localhost:64569/fl_main.html.tmp.tmp" [1]
+http://localhost:64569/gif/flex2_00.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_ex2_1.html [4249/4249] -> "localhost:64569/fl_ex2_1.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_ex2_2.html [3733/3733] -> "localhost:64569/fl_ex2_2.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/fl_ex2_3.html [3168/3168] -> "localhost:64569/fl_ex2_3.html.tmp.tmp" [1]
+http://localhost:64569/gif/tet_ev31.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev32.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev33.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev34.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev35.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev36.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev37.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev38.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev39.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev3a.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev3b.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev3c.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev3d.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/tet_ev3e.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/%7Ftet_ev3f.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/%7Ftet_ev3g.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/%7Ftet_ev3h.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/%7Ftet_ev3i.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/%7Ftet_ev3j.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex03.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex04.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex05.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex06.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex07.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex08.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2exs01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2ex09.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2exs02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2exs03.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2scb01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2tcb01.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2cb03.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2scb04.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2tcb02.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2cbr01.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2scb06.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2tcb03.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_4.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_5.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_6.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex2ex3_0.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL:http://localhost:64569/pryu.html [6048/6048] -> "localhost:64569/pryu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pken.html [6078/6078] -> "localhost:64569/pken.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pcyun.html [6423/6423] -> "localhost:64569/pcyun.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pguil.html [6384/6384] -> "localhost:64569/pguil.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pzang.html [5831/5831] -> "localhost:64569/pzang.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/phokuto.html [7495/7495] -> "localhost:64569/phokuto.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/psuka.html [8442/8442] -> "localhost:64569/psuka.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pdoku.html [6325/6325] -> "localhost:64569/pdoku.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/ppuru.html [7071/7071] -> "localhost:64569/ppuru.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pcura.html [7070/7070] -> "localhost:64569/pcura.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pkai.html [6456/6456] -> "localhost:64569/pkai.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/paren.html [6072/6072] -> "localhost:64569/paren.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pbure.html [6969/6969] -> "localhost:64569/pbure.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pdara.html [6300/6300] -> "localhost:64569/pdara.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pgouki.html [8917/8917] -> "localhost:64569/pgouki.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pvega.html [6909/6909] -> "localhost:64569/pvega.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pgaruda.html [7356/7356] -> "localhost:64569/pgaruda.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/psryu.html [7054/7054] -> "localhost:64569/psryu.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pbhokuto.html [7853/7853] -> "localhost:64569/pbhokuto.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pbeta.html [7404/7404] -> "localhost:64569/pbeta.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pganma.html [26966/26966] -> "localhost:64569/pganma.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL:http://localhost:64569/pseacret.html [2503/2503] -> "localhost:64569/pseacret.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_logo.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh01-01.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh01-02.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh01-03.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_01.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_02.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_03.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/eh_02_04.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_05.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_06.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_07.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/eh_02_08.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/eh_02_09.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/pb.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/kb.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ya_4b.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ya_6b.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ya_2b.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ya_3b.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ya_1b.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ya_8b.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_9b.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_1.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_2.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_3.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_4.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_5.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex3_sy01_6.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/ex3_sy02.html [6018/6018] -> "localhost:64569/ex3_sy02.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/ex3_ex01.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/smc_logos.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_n.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_s.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_02_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_02_2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/scm_02_3.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:16 URL:http://localhost:64569/card/s2.html [642/642] -> "localhost:64569/card/s2.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/clow_s2.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:16 URL:http://localhost:64569/card/s3.html [915/915] -> "localhost:64569/card/s3.html.tmp.tmp" [1]
+2026-05-16 22:56:16 URL: http://localhost:64569/gif/clow_s3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/s1.html [875/875] -> "localhost:64569/card/s1.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_s1.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/s4.html [527/527] -> "localhost:64569/card/s4.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_s4.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a03.html [546/546] -> "localhost:64569/card/a03.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_03.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a11.html [758/758] -> "localhost:64569/card/a11.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_11.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a02.html [879/879] -> "localhost:64569/card/a02.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_02.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a10.html [991/991] -> "localhost:64569/card/a10.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_10.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a15.html [608/608] -> "localhost:64569/card/a15.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_15.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a08.html [765/765] -> "localhost:64569/card/a08.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_08.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a13.html [572/572] -> "localhost:64569/card/a13.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_13.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a14.html [869/869] -> "localhost:64569/card/a14.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_14.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a07.html [683/683] -> "localhost:64569/card/a07.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_07.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a12.html [792/792] -> "localhost:64569/card/a12.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_12.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a09.html [632/632] -> "localhost:64569/card/a09.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_09.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a04.html [572/572] -> "localhost:64569/card/a04.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_04.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a06.html [728/728] -> "localhost:64569/card/a06.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_06.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a01.html [680/680] -> "localhost:64569/card/a01.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_01.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL:http://localhost:64569/card/a05.html [791/791] -> "localhost:64569/card/a05.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/clow_05.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/skr_logos.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_01_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_01_2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_01_3.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_01_4.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_01_5.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL:http://localhost:64569/skr_0101.html [4124/4124] -> "localhost:64569/skr_0101.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/skr_0102.html [4616/4616] -> "localhost:64569/skr_0102.html.tmp.tmp" [1]
+http://localhost:64569/gif/skr_01_6.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL:http://localhost:64569/skr_01tr.html [5448/5448] -> "localhost:64569/skr_01tr.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/skr_01po.html [4651/4651] -> "localhost:64569/skr_01po.html.tmp.tmp" [1]
+http://localhost:64569/gif/skr_02_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_02_2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_02_3.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_03_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_04_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_05_1.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_05_2.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_05_4.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/skr_05_3.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ryu.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ryu.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_ryu01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_ryu02.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ken.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ken.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ken01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ken02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_chu.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_chn.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_chn01.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_chn02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_gai.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_gai.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_gai01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_gai02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_doc.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_doc.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_doc01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_doc02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_ska.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_ska.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_ska01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_ska02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ya_7b.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_hkt.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_hkt.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_hkt01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_hkt02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_zng.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_zng.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_zng01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_zng02.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_blk.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_blk.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_blk01.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_blk02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_bal.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_bal.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_bal01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_bal02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dhl.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dhl.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dhl01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dhl02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_jck.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_jck.jpg:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_jck01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_jck02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_sha.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sha.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sha01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sha02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_nns.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_nns.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_nns01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_nns02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_are.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_are.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_are01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_are02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_ros.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ros.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ros01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_ros02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_sag.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sag.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sag01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sag02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_veg.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_veg.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_veg01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_veg02.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_pul.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_pul.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_pul01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_pul02.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dru.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dru.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dru01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_dru02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_sdg.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sdg.jpg:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sdg01.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_sdg02.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/ex2p_grd.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_grd.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_grd01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_grd02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/ex2p_kir.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_kir.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_kir01.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/ex2p_kir02.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/gif/kano.gif:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/gif/fl_menubg.gif:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_chara.html [2832/2832] -> "localhost:64569/fl_chara.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_syste.html [2437/2437] -> "localhost:64569/fl_syste.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_extra.html [2563/2563] -> "localhost:64569/fl_extra.html.tmp.tmp" [1]
+http://localhost:64569/new/index.html:
+Remote file does not exist -- broken link!!!
+http://localhost:64569/prod/index.html:
+Remote file does not exist -- broken link!!!
+2026-05-16 22:56:17 URL:http://localhost:64569/board/index.html [3005/3005] -> "localhost:64569/board/index.html.tmp.tmp" [1]
+http://localhost:64569/plan/index.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_1.gif:
+2026-05-16 22:56:17 URL:http://localhost:64569/dep/index.html [1086/1086] -> "localhost:64569/dep/index.html.tmp.tmp" [1]
+http://localhost:64569/web/index.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_2.gif:
+http://localhost:64569/gif/fl_bg1.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_3.gif:
+http://localhost:64569/gif/flex2_10.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_4.gif:
+http://localhost:64569/gif/flex2_11.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_5.gif:
+http://localhost:64569/gif/flex2_12.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/skr_0101.html:
+http://localhost:64569/gif/flex2_13.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/skr_0102.html:
+http://localhost:64569/gif/flex2_14.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_01_6.gif:
+http://localhost:64569/gif/flex2_18.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/skr_01tr.html:
+http://localhost:64569/gif/flex2_19.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/skr_01po.html:
+http://localhost:64569/gif/flex2_15.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_02_1.gif:
+http://localhost:64569/gif/flex2_16.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_02_2.gif:
+http://localhost:64569/gif/flex2_17.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_02_3.gif:
+http://localhost:64569/gif/flex2_20.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_03_1.gif:
+http://localhost:64569/gif/flex2_21.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_04_1.gif:
+http://localhost:64569/gif/flex2_22.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_05_1.gif:
+http://localhost:64569/gif/flex2_23.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_05_2.gif:
+http://localhost:64569/gif/flex2_27.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_05_4.jpg:
+http://localhost:64569/gif/flex2_25.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/skr_05_3.jpg:
+http://localhost:64569/gif/flex2_26.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ryu.gif:
+http://localhost:64569/gif/flex2_30.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ryu.jpg:
+http://localhost:64569/gif/flex2_32.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ryu01.gif:
+http://localhost:64569/gif/flex2_31.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ryu02.gif:
+http://localhost:64569/gif/flex2_33.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ken.gif:
+http://localhost:64569/gif/flex2_34.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ken.jpg:
+http://localhost:64569/main.css:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ken01.gif:
+http://localhost:64569/flexslider.css:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ken02.gif:
+http://localhost:64569/lightbox.css:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_chu.gif:
+http://localhost:64569/js/jquery.js:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_chn.jpg:
+http://localhost:64569/js/script.js:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_chn01.gif:
+http://localhost:64569/js/jquery.smoothscroll.js:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_chn02.gif:
+http://localhost:64569/js/jquery.flexslider.js:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_gai.gif:
+http://localhost:64569/js/lightbox.js:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_gai.jpg:
+http://localhost:64569/material/logo_arika.png:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_gai01.gif:
+http://localhost:64569/material/chara_knitty.png:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_gai02.gif:
+http://localhost:64569/index_en.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_doc.gif:
+http://localhost:64569/notice/notice_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_doc.jpg:
+http://localhost:64569/news/news_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_doc01.gif:
+http://localhost:64569/game/game_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_doc02.gif:
+http://localhost:64569/game/related_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ska.gif:
+http://localhost:64569/company/company_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ska.jpg:
+http://localhost:64569/recruit/recruit_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ska01.gif:
+http://localhost:64569/goods/goods_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ska02.gif:
+http://localhost:64569/special/sp_wallpaper/wallpaper_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ya_7b.gif:
+http://localhost:64569/special/sp_interview/interview_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_hkt.gif:
+http://localhost:64569/special/sp_material/material_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_hkt.jpg:
+http://localhost:64569/product/fexl_hp/jp/fexl_jp.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_hkt01.gif:
+http://localhost:64569/material/img_jp_top6.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_hkt02.gif:
+http://localhost:64569/material/img_jp_top5.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_zng.gif:
+http://localhost:64569/material/img_jp_top0.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_zng.jpg:
+http://localhost:64569/product/pitapat/index.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_zng01.gif:
+http://localhost:64569/material/img_jp_top2.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_zng02.gif:
+http://localhost:64569/material/img_jp_top3.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_blk.gif:
+http://localhost:64569/material/img_jp_top4.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_blk.jpg:
+http://localhost:64569/info_jp/top-umekomi.php:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_blk01.gif:
+http://localhost:64569/material/pickup_img/pickup_calendar.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_blk02.gif:
+http://localhost:64569/material/pickup_img/pickup_news.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_bal.gif:
+http://localhost:64569/news/press-release/arika-release_20240423.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_bal.jpg:
+http://localhost:64569/news/press-release/arika-release_20240312.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_bal01.gif:
+http://localhost:64569/news/press-release/arika-release_20240220.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_bal02.gif:
+http://localhost:64569/material/pickup_img/pickup_goods.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dhl.gif:
+http://localhost:64569/news/press-release/arika-release_20230206.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dhl.jpg:
+http://localhost:64569/news/press-release/arika-release_20211217.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dhl01.gif:
+http://localhost:64569/news/press-release/arika-release_20211025.pdf:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dhl02.gif:
+http://localhost:64569/material/pickup_img/pickup_interview.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_jck.gif:
+http://localhost:64569/material/pickup_img/pickup_fexlad.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_jck.jpg:
+http://localhost:64569/material/pickup_img/pickup_line_jp.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_jck01.gif:
+http://localhost:64569/material/pickup_img/pickup_material.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_jck02.gif:
+http://localhost:64569/material/pickup_img/pickup_fexl-alpha.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sha.gif:
+http://localhost:64569/material/pickup_img/pickup_shop.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sha.jpg:
+http://localhost:64569/material/pickup_img/pickup_tekuteku.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sha01.gif:
+http://localhost:64569/material/pickup_img/pickup_fexl_cd.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sha02.gif:
+http://localhost:64569/material/pickup_img/pickup_recruit.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_nns.gif:
+2026-05-16 22:56:17 URL: http://localhost:64569/Image4.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/card/clow_s_2.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_nns.jpg:
+2026-05-16 22:56:17 URL: http://localhost:64569/card/clow_s_3.jpg 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/card/clow_s_1.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/card/clow_s_4.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_nns01.gif:
+http://localhost:64569/card/clow_a03.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_nns02.gif:
+http://localhost:64569/card/clow_a11.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_are.gif:
+http://localhost:64569/card/clow_a02.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_are.jpg:
+http://localhost:64569/card/clow_a10.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_are01.gif:
+http://localhost:64569/card/clow_a15.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_are02.gif:
+http://localhost:64569/card/clow_a08.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ros.gif:
+http://localhost:64569/card/clow_a13.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ros.jpg:
+http://localhost:64569/card/clow_a14.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ros01.gif:
+2026-05-16 22:56:17 URL: http://localhost:64569/card/clow_a07.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/card/clow_a12.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_ros02.gif:
+http://localhost:64569/card/clow_a09.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sag.gif:
+2026-05-16 22:56:17 URL: http://localhost:64569/card/clow_a04.jpg 200 OK
+unlink: No such file or directory
+http://localhost:64569/card/clow_a06.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sag.jpg:
+http://localhost:64569/card/clow_a01.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sag01.gif:
+http://localhost:64569/card/clow_a05.jpg:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sag02.gif:
+http://localhost:64569/gif/skr_0101_1.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_veg.gif:
+http://localhost:64569/gif/skr_0101_2.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_veg.jpg:
+http://localhost:64569/gif/skr_0101_3.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_veg01.gif:
+http://localhost:64569/gif/skr_0101_5.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_veg02.gif:
+http://localhost:64569/gif/skr_0101_6.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_pul.gif:
+http://localhost:64569/gif/skr_0102_2.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_pul.jpg:
+http://localhost:64569/gif/skr_0102_3.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_pul01.gif:
+http://localhost:64569/gif/skr_0102_4.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_pul02.gif:
+http://localhost:64569/gif/skr_0102_5.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dru.gif:
+http://localhost:64569/gif/skr_0102_6.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dru.jpg:
+http://localhost:64569/gif/skr_0102_7.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dru01.gif:
+http://localhost:64569/gif/skr_01tr_1.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_dru02.gif:
+http://localhost:64569/gif/skr_01tr_2.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sdg.gif:
+http://localhost:64569/gif/skr_01tr_3.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sdg.jpg:
+http://localhost:64569/gif/skr_01tr_4.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sdg01.gif:
+http://localhost:64569/gif/skr_01po_1.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_sdg02.gif:
+http://localhost:64569/gif/skr_01po_2.gif:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_grd.gif:
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_tet.html [5809/5809] -> "localhost:64569/fl_ch_tet.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_geo.html [5198/5198] -> "localhost:64569/fl_ch_geo.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_hon.html [5815/5815] -> "localhost:64569/fl_ch_hon.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_lan.html [7672/7672] -> "localhost:64569/fl_ch_lan.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_jan.html [8721/8721] -> "localhost:64569/fl_ch_jan.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_exo.html [6039/6039] -> "localhost:64569/fl_ch_exo.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_sha.html [8512/8512] -> "localhost:64569/fl_ch_sha.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_jig.html [5936/5936] -> "localhost:64569/fl_ch_jig.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_ses.html [7358/7358] -> "localhost:64569/fl_ch_ses.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_cap.html [7307/7307] -> "localhost:64569/fl_ch_cap.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_all.html [6182/6182] -> "localhost:64569/fl_ch_all.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_bla.html [5119/5119] -> "localhost:64569/fl_ch_bla.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_fen.html [6146/6146] -> "localhost:64569/fl_ch_fen.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_cle.html [6660/6660] -> "localhost:64569/fl_ch_cle.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ch_ajax.html [8318/8318] -> "localhost:64569/fl_ch_ajax.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_m12.html [3431/3431] -> "localhost:64569/fl_m12.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_m13.html [3553/3553] -> "localhost:64569/fl_m13.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy01.html [2880/2880] -> "localhost:64569/fl_sy01.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy02.html [4143/4143] -> "localhost:64569/fl_sy02.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy03.html [2768/2768] -> "localhost:64569/fl_sy03.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy04.html [2667/2667] -> "localhost:64569/fl_sy04.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy05.html [2119/2119] -> "localhost:64569/fl_sy05.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy06.html [3438/3438] -> "localhost:64569/fl_sy06.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy07.html [2067/2067] -> "localhost:64569/fl_sy07.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_sy08.html [2290/2290] -> "localhost:64569/fl_sy08.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_m23.html [3157/3157] -> "localhost:64569/fl_m23.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex1_0.html [2100/2100] -> "localhost:64569/fl_ex1_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex4_0.html [2693/2693] -> "localhost:64569/fl_ex4_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex3_0.html [2273/2273] -> "localhost:64569/fl_ex3_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex6_0.html [3039/3039] -> "localhost:64569/fl_ex6_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex7_0.html [3927/3927] -> "localhost:64569/fl_ex7_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex8_0.html [3037/3037] -> "localhost:64569/fl_ex8_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex9_0.html [3701/3701] -> "localhost:64569/fl_ex9_0.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex10.html [3098/3098] -> "localhost:64569/fl_ex10.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL:http://localhost:64569/fl_ex12.html [2208/2208] -> "localhost:64569/fl_ex12.html.tmp.tmp" [1]
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/bbs_bu.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/bbs_b.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/board/board00/:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_grd.jpg:
+http://localhost:64569/board/board01/:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_grd01.gif:
+http://localhost:64569/board/board02/:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_grd02.gif:
+http://localhost:64569/board/arikabbs00.cgi:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_kir.gif:
+http://localhost:64569/board/sfex-s.cgi:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_kir.jpg:
+http://localhost:64569/board/main.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_kir01.gif:
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/co_bu.gif 200 OK
+unlink: No such file or directory
+2026-05-16 22:56:17 URL: http://localhost:64569/gif/co_b.gif 200 OK
+unlink: No such file or directory
+http://localhost:64569/dep/dep00.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/ex2p_kir02.gif:
+http://localhost:64569/dep/dep01.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/kano.gif:
+http://localhost:64569/dep/main.html:
 Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/fl_menubg.gif:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_chara.html [2832/2832] -> "localhost:50316/fl_chara.html.tmp.tmp" [1]
-http://localhost:50316/fl_syste.html:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/fl_extra.html [2563/2563] -> "localhost:50316/fl_extra.html.tmp.tmp" [1]
-http://localhost:50316/new/index.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/prod/index.html:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/board/index.html [3005/3005] -> "localhost:50316/board/index.html.tmp.tmp" [1]
-http://localhost:50316/plan/index.html:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:34:37 URL:http://localhost:50316/dep/index.html [1086/1086] -> "localhost:50316/dep/index.html.tmp.tmp" [1]
-http://localhost:50316/web/index.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/fl_bg1.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_10.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_11.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_12.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_13.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_14.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_18.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_19.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_15.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_16.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_17.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_20.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_21.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_22.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_23.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_27.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_25.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_26.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_30.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_32.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_31.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_33.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/flex2_34.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/Image4.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_s_2.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_s_3.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_s_1.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_s_4.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a03.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a11.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a02.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a10.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a15.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a08.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a13.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a14.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a07.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a12.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a09.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a04.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a06.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a01.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/card/clow_a05.jpg:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_tet.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_geo.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_hon.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_lan.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_jan.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_exo.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_sha.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_jig.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_ses.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_cap.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_all.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_bla.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_fen.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_cle.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ch_ajax.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_m12.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_m13.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_m23.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex1_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex4_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex3_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex6_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex7_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex8_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex9_0.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex10.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/fl_ex12.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/bbs_bu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/bbs_b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/board00/:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/board01/:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/board02/:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/arikabbs00.cgi:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/sfex-s.cgi:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/board/main.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/co_bu.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/gif/co_b.gif:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/dep/dep00.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/dep/dep01.html:
-Remote file does not exist -- broken link!!!
-http://localhost:50316/dep/main.html:
-Remote file does not exist -- broken link!!!
-Found 538 broken links.
+Found 378 broken links.
 
-http://localhost:50316/gif/tet04_02.gif
-http://localhost:50316/gif/tet_grs.gif
-http://localhost:50316/card/clow_a13.jpg
-http://localhost:50316/gif/tet_i091.gif
-http://localhost:50316/gif/ya_6.gif
-http://localhost:50316/gif/tet03_01.gif
-http://localhost:50316/gif/ex2ryu.gif
-http://localhost:50316/gif/ex2p_veg02.gif
-http://localhost:50316/gif/ex2p_jck.gif
-http://localhost:50316/card/clow_s_1.jpg
-http://localhost:50316/board/board00/
-http://localhost:50316/fl_ex12.html
-http://localhost:50316/gif/tet_ur1.gif
-http://localhost:50316/gif/tet_i06.gif
-http://localhost:50316/gif/ex2_ind2.jpg
-http://localhost:50316/fl_m23.html
-http://localhost:50316/gif/tetrlogo.gif
-http://localhost:50316/gif/tet_ev37.gif
-http://localhost:50316/gif/ex2ex07.gif
-http://localhost:50316/gif/ex2p_are.gif
-http://localhost:50316/gif/tet_i121.gif
-http://localhost:50316/gif/tet_ev22.jpg
-http://localhost:50316/gif/ex2p_doc.gif
-http://localhost:50316/gif/ex2p_zng.jpg
-http://localhost:50316/gif/flex2_30.gif
-http://localhost:50316/board/board01/
-http://localhost:50316/gif/ex2_c_ry1.gif
-http://localhost:50316/gif/ex2ex2_3.jpg
-http://localhost:50316/gif/ex2p_doc02.gif
-http://localhost:50316/gif/ex2p_grd02.gif
-http://localhost:50316/gif/ya_4.gif
-http://localhost:50316/pganma.html
-http://localhost:50316/gif/ex2ch120.gif
-http://localhost:50316/gif/tet_i17.gif
-http://localhost:50316/gif/ex2_nana.gif
-http://localhost:50316/gif/tet_i043.gif
-http://localhost:50316/card/clow_a11.jpg
-http://localhost:50316/gif/ex3_sy01_6.jpg
-http://localhost:50316/gif/flex2_19.jpg
-http://localhost:50316/gif/ex2_guil.gif
-http://localhost:50316/gif/tet_i04.gif
-http://localhost:50316/psuka.html
-http://localhost:50316/gif/ex2_n_za.gif
-http://localhost:50316/pcura.html
-http://localhost:50316/fl_ex8_0.html
-http://localhost:50316/gif/tet_i132.gif
-http://localhost:50316/gif/tet_ev35.gif
-http://localhost:50316/gif/ex2_c_ho4.jpg
-http://localhost:50316/gif/tet_irs1.gif
-http://localhost:50316/gif/ex2_c_sh1.gif
-http://localhost:50316/gif/ex2_kair.gif
-http://localhost:50316/gif/ex2ex05.gif
-http://localhost:50316/gif/ex2cb03.gif
-http://localhost:50316/board/board02/
-http://localhost:50316/gif/ex2p_blk02.gif
-http://localhost:50316/gif/ex2p_zng.gif
-http://localhost:50316/gif/ex2p_sdg02.gif
-http://localhost:50316/gif/ex2_c_za3.jpg
-http://localhost:50316/gif/ex2ex2_1.jpg
-http://localhost:50316/gif/tet_red.gif
-http://localhost:50316/gif/ex2_c_dh3.jpg
-http://localhost:50316/gif/ya_2.gif
-http://localhost:50316/prod/index.html
-http://localhost:50316/gif/tet_i15.gif
-http://localhost:50316/gif/tet_i041.gif
-http://localhost:50316/gif/ex2op160.mov
-http://localhost:50316/gif/ex3_sy01_4.jpg
-http://localhost:50316/gif/ex2p_bal02.gif
-http://localhost:50316/gif/tet_i143.gif
-http://localhost:50316/gif/ya_6b.gif
-http://localhost:50316/gif/scm_n.jpg
-http://localhost:50316/gif/tet_i02.gif
-http://localhost:50316/gif/skr_04_1.gif
-http://localhost:50316/gif/ex2p_nns01.gif
-http://localhost:50316/gif/flex2_17.jpg
-http://localhost:50316/gif/ex2_c_ho2.jpg
-http://localhost:50316/gif/tet_ev33.gif
-http://localhost:50316/gif/ex2ex03.gif
-http://localhost:50316/gif/ex3_ex01.jpg
-http://localhost:50316/gif/ex2logo_1.gif
-http://localhost:50316/gif/ex2cb01.gif
-http://localhost:50316/gif/ex2p_blk.jpg
-http://localhost:50316/gif/ex2_n_ch.gif
-http://localhost:50316/gif/ex2p_hkt.jpg
-http://localhost:50316/gif/tet_blue.gif
-http://localhost:50316/gif/ex2_n_ga.gif
-http://localhost:50316/gif/ex2p_dru.jpg
-http://localhost:50316/gif/ex2_zang.gif
-http://localhost:50316/gif/fl_bg1.gif
-http://localhost:50316/gif/ex2p_gai.jpg
-http://localhost:50316/gif/tet_i13.gif
-http://localhost:50316/gif/ex2p_ska02.gif
-http://localhost:50316/gif/tet_ev3d.gif
-http://localhost:50316/gif/%7Ftet_ev3i.gif
-http://localhost:50316/gif/ex2_n_na.gif
-http://localhost:50316/gif/ex3_sy01_2.jpg
-http://localhost:50316/gif/ex2p_gai01.gif
-http://localhost:50316/gif/tet_i141.gif
-http://localhost:50316/gif/ex2ex_na.gif
-http://localhost:50316/gif/flex2_15.jpg
-http://localhost:50316/gif/skr_mark.gif
-http://localhost:50316/gif/ex2p_dhl.jpg
-http://localhost:50316/gif/ex2hkt_m.gif
-http://localhost:50316/gif/ex2scb01.gif
-http://localhost:50316/gif/skr_02_3.gif
-http://localhost:50316/gif/ex2p_ken02.gif
-http://localhost:50316/gif/ex2gb_na.gif
-http://localhost:50316/gif/tet_ev31.gif
-http://localhost:50316/gif/ex2ex01.gif
-http://localhost:50316/gif/ex2p_blk.gif
-http://localhost:50316/fl_m13.html
-http://localhost:50316/gif/scm_logo.gif
-http://localhost:50316/gif/ex2tcb02.gif
-http://localhost:50316/gif/ex2p_hkt.gif
-http://localhost:50316/gif/ex2_c_sk2.jpg
-http://localhost:50316/gif/ex2_c_za1.gif
-http://localhost:50316/gif/ex2p_pul01.gif
-http://localhost:50316/gif/ex2p_dru.gif
-http://localhost:50316/gif/ex2_c_dh1.gif
-http://localhost:50316/gif/tet_i152.gif
-http://localhost:50316/gif/ex2hkt.mov
-http://localhost:50316/gif/ex2p_gai.gif
-http://localhost:50316/gif/tet_i11.gif
-http://localhost:50316/pbeta.html
-http://localhost:50316/gif/flex2_26.jpg
-http://localhost:50316/card/clow_a09.jpg
-http://localhost:50316/gif/tet_ev3b.gif
-http://localhost:50316/gif/%7Ftet_ev3g.gif
-http://localhost:50316/gif/ex2p_ryu.jpg
-http://localhost:50316/gif/ex2ex1_3.jpg
-http://localhost:50316/gif/ex2p_chn01.gif
-http://localhost:50316/gif/eh_02_08.jpg
-http://localhost:50316/gif/ex2ev03_2.jpg
-http://localhost:50316/gif/flex2_13.jpg
-http://localhost:50316/board/main.html
-http://localhost:50316/gif/ex2p_dhl.gif
-http://localhost:50316/gif/ex_alogo.gif
-http://localhost:50316/gif/ex3_index.jpg
-http://localhost:50316/gif/ex2ev01_8.gif
-http://localhost:50316/gif/ya_1b.gif
-http://localhost:50316/gif/tet01_1.gif
-http://localhost:50316/gif/skr_02_1.gif
-http://localhost:50316/gif/ex2ex3_6.jpg
-http://localhost:50316/board/arikabbs00.cgi
-http://localhost:50316/gif/ex2ryu_m.gif
-http://localhost:50316/gif/tet_i061.gif
-http://localhost:50316/gif/ya_8b.gif
-http://localhost:50316/gif/ex2p_sag02.gif
-http://localhost:50316/gif/cyan.gif
-http://localhost:50316/pguil.html
-http://localhost:50316/gif/skr_05_4.jpg
-http://localhost:50316/gif/skr_logo.gif
-http://localhost:50316/gif/ex2p_kir02.gif
-http://localhost:50316/gif/ex2_n_ba.gif
-http://localhost:50316/card/clow_a07.jpg
-http://localhost:50316/fl_ex7_0.html
-http://localhost:50316/gif/ex2p_bal.jpg
-http://localhost:50316/gif/ex2p_ryu.gif
-http://localhost:50316/pdoku.html
-http://localhost:50316/gif/ex2ex1_1.jpg
-http://localhost:50316/gif/ex2p_ken.jpg
-http://localhost:50316/gif/ex2p_ros01.gif
-http://localhost:50316/gif/flex2_11.jpg
-http://localhost:50316/gif/ex2_c_ka1.jpg
-http://localhost:50316/gif/ex2_chun.gif
-http://localhost:50316/gif/tet_i072.gif
-http://localhost:50316/gif/tet_org.gif
-http://localhost:50316/gif/ex2g1120.gif
-http://localhost:50316/gif/ex2ev01_6.gif
-http://localhost:50316/gif/ex2_n_ho.gif
-http://localhost:50316/gif/flex2_00.gif
-http://localhost:50316/gif/ex2ex3_4.jpg
-http://localhost:50316/gif/ex2sc02.gif
-http://localhost:50316/gif/ex2_garu.gif
-http://localhost:50316/skr_0102.html
-http://localhost:50316/gif/skr_03_1.gif
-http://localhost:50316/gif/ex2p_chn.jpg
-http://localhost:50316/fl_ch_cap.html
-http://localhost:50316/gif/skr_01_5.gif
-http://localhost:50316/gif/tet_i161.gif
-http://localhost:50316/gif/ex2_n_ke.gif
-http://localhost:50316/ppuru.html
-http://localhost:50316/gif/ex2_n_sh.gif
-http://localhost:50316/gif/tet03_06.gif
-http://localhost:50316/gif/flex2_22.jpg
-http://localhost:50316/gif/ex2p_sha02.gif
-http://localhost:50316/card/clow_a05.jpg
-http://localhost:50316/gif/tet_rev1.gif%7F
-http://localhost:50316/gif/ex2p_hkt01.gif
-http://localhost:50316/gif/tet_i102.gif
-http://localhost:50316/gif/ex2exs02.gif
-http://localhost:50316/gif/ex2p_bal.gif
-http://localhost:50316/gif/ex2_ryu.gif
-http://localhost:50316/gif/ex2p_ken.gif
-http://localhost:50316/gif/eh_02_04.jpg
-http://localhost:50316/fl_ch_hon.html
-http://localhost:50316/gif/ex2p_are02.gif
-http://localhost:50316/fl_ch_all.html
-http://localhost:50316/gif/orange.gif
-http://localhost:50316/gif/ex2_c_gu1.gif
-http://localhost:50316/gif/ex2ev01_4.gif
-http://localhost:50316/gif/tet_i172.gif
-http://localhost:50316/gif/ex2ex3_2.jpg
-http://localhost:50316/gif/ex2p_dhl02.gif
-http://localhost:50316/gif/scm_02_3.gif
-http://localhost:50316/gif/ex2p_zng02.gif
-http://localhost:50316/fl_ch_cle.html
-http://localhost:50316/gif/ex2_ev41.gif
-http://localhost:50316/gif/skr_01_3.gif
-http://localhost:50316/gif/flex2_33.jpg
-http://localhost:50316/gif/tet_i011.gif
-http://localhost:50316/gif/ex2_dhal.gif
-http://localhost:50316/gif/ya_9.gif
-http://localhost:50316/gif/flbg.gif
-http://localhost:50316/gif/tet03_04.gif
-http://localhost:50316/gif/ya_3b.gif
-http://localhost:50316/gif/skr_05_2.gif
-http://localhost:50316/gif/ex2p_dru02.gif
-http://localhost:50316/gif/ex2p_sdg.jpg
-http://localhost:50316/card/clow_s_4.jpg
-http://localhost:50316/card/clow_a03.jpg
-http://localhost:50316/gif/tet_i081.gif
-http://localhost:50316/dep/dep01.html
-http://localhost:50316/gif/paple.gif
-http://localhost:50316/gif/tet_i09.gif
-http://localhost:50316/gif/tet_i183.gif
-http://localhost:50316/gif/ex2_ind5.jpg
-http://localhost:50316/gif/ex2_ken.gif
-http://localhost:50316/gif/ex2p_ryu01.gif
-http://localhost:50316/plan/index.html
-http://localhost:50316/gif/ex2ev01_2.gif
-http://localhost:50316/gif/tet_i022.gif
-http://localhost:50316/gif/ex2ex3_0.jpg
-http://localhost:50316/gif/scm_02_1.gif
-http://localhost:50316/gif/ex2cbr01.gif
-http://localhost:50316/gif/skr_01_1.gif
-http://localhost:50316/gif/flex2_31.jpg
-http://localhost:50316/pzang.html
-http://localhost:50316/gif/red.gif
-http://localhost:50316/card/clow_a14.jpg
-http://localhost:50316/gif/ex2_n_ka.gif
-http://localhost:50316/gif/ex2p_sdg.gif
-http://localhost:50316/gif/ex2_n_bl.gif
-http://localhost:50316/gif/tet_i111.gif
-http://localhost:50316/gif/ya_7.gif
-http://localhost:50316/gif/ex2_haya.gif
-http://localhost:50316/gif/tet03_02.gif
-http://localhost:50316/gif/ex2sh120m.gif
-http://localhost:50316/gif/exa_dhal.gif
-http://localhost:50316/gif/ex2p_jck01.gif
-http://localhost:50316/gif/flex2_20.gif
-http://localhost:50316/card/clow_s_2.jpg
-http://localhost:50316/card/clow_a01.jpg
-http://localhost:50316/skr_01tr.html
-http://localhost:50316/fl_ex4_0.html
-http://localhost:50316/gif/scm_s.jpg
-http://localhost:50316/gif/tet_ur2.gif
-http://localhost:50316/gif/tet_i07.gif
-http://localhost:50316/gif/tet_i181.gif
-http://localhost:50316/gif/sakurabg.gif
-http://localhost:50316/gif/ex2_ind3.jpg
-http://localhost:50316/gif/ex2p_kir.jpg
-http://localhost:50316/new/index.html
-http://localhost:50316/fl_ch_fen.html
-http://localhost:50316/gif/ex2gb01.gif
-http://localhost:50316/gif/tet_ev38.gif
-http://localhost:50316/gif/ex2op01.gif
-http://localhost:50316/gif/ex2ex08.gif
-http://localhost:50316/gif/ex2_c_sh2.jpg
-http://localhost:50316/gif/ex2p_nns.jpg
-http://localhost:50316/gif/ex2ev02_2.gif
-http://localhost:50316/gif/tet_i122.gif
-http://localhost:50316/gif/tet_ev23.jpg
-http://localhost:50316/gif/tet_zen.gif
-http://localhost:50316/gif/tet04_01.gif
-http://localhost:50316/gif/k.gif
-http://localhost:50316/card/clow_a12.jpg
-http://localhost:50316/gif/ex2p_veg01.gif
-http://localhost:50316/gif/tet_i18.gif
-http://localhost:50316/gif/ex2sh120.mov
-http://localhost:50316/pgouki.html
-http://localhost:50316/fl_ch_ajax.html
-http://localhost:50316/skr_01po.html
-http://localhost:50316/gif/scm_bg.gif
-http://localhost:50316/gif/tet_i05.gif
-http://localhost:50316/gif/fl_slogo%7F.gif
-http://localhost:50316/gif/tet_i031.gif
-http://localhost:50316/gif/ex2_ind1.jpg
-http://localhost:50316/gif/ex2cb_na.gif
-http://localhost:50316/gif/ex2scb06.gif
-http://localhost:50316/pryu.html
-http://localhost:50316/gif/smc_logos.gif
-http://localhost:50316/gif/ex2p_kir.gif
-http://localhost:50316/gif/tet_ev36.gif
-http://localhost:50316/gif/ex2ex06.gif
-http://localhost:50316/gif/tet_irs2.gif
-http://localhost:50316/gif/ex2p_ros.jpg
-http://localhost:50316/fl_ch_jig.html
-http://localhost:50316/gif/ex2p_nns.gif
-http://localhost:50316/pcyun.html
-http://localhost:50316/gif/ex2_n_gu.gif
-http://localhost:50316/gif/tet_ev21.jpg
-http://localhost:50316/fl_ch_bla.html
-http://localhost:50316/gif/prod_bu.gif
-http://localhost:50316/gif/ex2p_doc01.gif
-http://localhost:50316/gif/ex2ex2_2.jpg
-http://localhost:50316/gif/ex2ryu.mov
-http://localhost:50316/gif/tet_pap.gif
-http://localhost:50316/gif/ya_3.gif
-http://localhost:50316/gif/ex2p_grd01.gif
-http://localhost:50316/card/clow_a10.jpg
-http://localhost:50316/gif/tet_i16.gif
-http://localhost:50316/gif/tet_i042.gif
-http://localhost:50316/gif/ex2_c_gr1.jpg
-http://localhost:50316/gif/ex3_sy01_5.jpg
-http://localhost:50316/gif/ex2p_nns02.gif
-http://localhost:50316/gif/flex2_18.jpg
-http://localhost:50316/fl_ex9_0.html
-http://localhost:50316/gif/tet_i03.gif
-http://localhost:50316/gif/ex2p_ska.jpg
-http://localhost:50316/gif/ex2_shar.gif
-http://localhost:50316/gif/ex2scb04.gif
-http://localhost:50316/fl_ch_jan.html
-http://localhost:50316/gif/ex2_c_ho3.jpg
-http://localhost:50316/gif/tet_ev34.gif
-http://localhost:50316/gif/tet_i131.gif
-http://localhost:50316/gif/ex2ex04.gif
-http://localhost:50316/gif/ex2p_ros.gif
-http://localhost:50316/gif/ex2cb02.gif
-http://localhost:50316/gif/ex2exa01.gif
-http://localhost:50316/gif/tet_big1.gif%7F
-http://localhost:50316/gif/ex2p_blk01.gif
-http://localhost:50316/gif/ex2p_sdg01.gif
-http://localhost:50316/fl_m12.html
-http://localhost:50316/gif/ex2_c_za2.jpg
-http://localhost:50316/gif/tet_grn.gif
-http://localhost:50316/gif/ex2ch120.mov
-http://localhost:50316/gif/ex2_c_dh2.jpg
-http://localhost:50316/gif/ya_1.gif
-http://localhost:50316/paren.html
-http://localhost:50316/gif/tet_i14.gif
-http://localhost:50316/gif/ex2hkt.gif
-http://localhost:50316/gif/tet_ev3e.gif
-http://localhost:50316/gif/%7Ftet_ev3j.gif
-http://localhost:50316/gif/ex2p_gai02.gif
-http://localhost:50316/gif/hokutobg.gif
-http://localhost:50316/gif/ex3_sy01_3.jpg
-http://localhost:50316/gif/tet_i142.gif
-http://localhost:50316/gif/ex2p_bal01.gif
-http://localhost:50316/gif/exa_saku.gif
-http://localhost:50316/gif/tet_i01.gif
-http://localhost:50316/gif/ex2p_ska.gif
-http://localhost:50316/gif/ex2p_veg.jpg
-http://localhost:50316/gif/flex2_16.jpg
-http://localhost:50316/gif/ex2_c_ke1.gif
-http://localhost:50316/fl_ex1_0.html
-http://localhost:50316/gif/tet_ev32.gif
-http://localhost:50316/gif/tet_cyan.gif
-http://localhost:50316/gif/ex2ex02.gif
-http://localhost:50316/gif/ex2p_chu.gif
-http://localhost:50316/gif/ex2p_sag.jpg
-http://localhost:50316/gif/bbs_b.gif
-http://localhost:50316/gif/ex2tcb03.gif
-http://localhost:50316/gif/ex2_c_ha1.gif
-http://localhost:50316/gif/tet_i051.gif
-http://localhost:50316/gif/ex2_c_sk3.jpg
-http://localhost:50316/gif/ex2p_pul02.gif
-http://localhost:50316/fl_ch_ses.html
-http://localhost:50316/gif/ex2ch120m.gif
-http://localhost:50316/gif/ya_7b.gif
-http://localhost:50316/phokuto.html
-http://localhost:50316/gif/flex2_27.jpg
-http://localhost:50316/gif/tet_i12.gif
-http://localhost:50316/gif/ex2p_ska01.gif
-http://localhost:50316/gif/%7Ftet_ev3h.gif
-http://localhost:50316/gif/tet_ev3c.gif
-http://localhost:50316/menu.html
-http://localhost:50316/gif/ex2ex1_4.jpg
-http://localhost:50316/pgaruda.html
-http://localhost:50316/gif/ex3_sy01_1.jpg
-http://localhost:50316/gif/tet_ev41.jpg
-http://localhost:50316/gif/ex2ev03_3.jpg
-http://localhost:50316/gif/ex2p_chn02.gif
-http://localhost:50316/gif/ex2_c_na1.jpg
-http://localhost:50316/gif/ex2p_veg.gif
-http://localhost:50316/gif/flex2_14.jpg
-http://localhost:50316/gif/skr_02_2.gif
-http://localhost:50316/gif/ex2_n_dh.gif
-http://localhost:50316/gif/ex2_c_ho1.gif
-http://localhost:50316/gif/tet_ev30.gif
-http://localhost:50316/gif/ex2_c_sd1.jpg
-http://localhost:50316/gif/ex2g1120m.gif
-http://localhost:50316/gif/ex2_n_ha.gif
-http://localhost:50316/gif/tet_i062.gif
-http://localhost:50316/gif/ex2p_ken01.gif
-http://localhost:50316/gif/ex2p_sag.gif
-http://localhost:50316/gif/ex2tcb01.gif
-http://localhost:50316/gif/fl_menubg.gif
-http://localhost:50316/gif/ex2plogo0.gif
-http://localhost:50316/skr_0101.html
-http://localhost:50316/gif/ex2_n_sk.gif
-http://localhost:50316/gif/flex2_25.jpg
-http://localhost:50316/gif/tet_i151.gif
-http://localhost:50316/gif/ex2_n_ry.gif
-http://localhost:50316/gif/tet_i10.gif
-http://localhost:50316/card/clow_a08.jpg
-http://localhost:50316/gif/tet_ev3a.gif
-http://localhost:50316/gif/%7Ftet_ev3f.gif
-http://localhost:50316/gif/ex2p_ros02.gif
-http://localhost:50316/gif/ex2ex1_2.jpg
-http://localhost:50316/gif/flex2_12.jpg
-http://localhost:50316/fl_ch_sha.html
-http://localhost:50316/gif/ex2ev03_1.jpg
-http://localhost:50316/fl_ex6_0.html
-http://localhost:50316/board/sfex-s.cgi
-http://localhost:50316/fl_syste.html
-http://localhost:50316/gif/ex2ev01_7.gif
-http://localhost:50316/psryu.html
-http://localhost:50316/gif/ex2ex3_5.jpg
-http://localhost:50316/gif/ex2sc03.gif
-http://localhost:50316/fl_ch_tet.html
-http://localhost:50316/pbhokuto.html
-http://localhost:50316/gif/ex2_dark.gif
-http://localhost:50316/pvega.html
-http://localhost:50316/gif/skr_01_6.gif
-http://localhost:50316/gif/tet_i162.gif
-http://localhost:50316/gif/ex2p_sag01.gif
-http://localhost:50316/gif/kano.gif
-http://localhost:50316/gif/ex2_c_sk1.gif
-http://localhost:50316/gif/skr_05_3.jpg
-http://localhost:50316/gif/co_bu.gif
-http://localhost:50316/gif/tet03_07.gif
-http://localhost:50316/gif/green.gif
-http://localhost:50316/gif/ex2p_kir01.gif
-http://localhost:50316/gif/tet_tls1.gif%7F
-http://localhost:50316/gif/flex2_23.jpg
-http://localhost:50316/gif/ex2op120.mov
-http://localhost:50316/card/clow_a06.jpg
-http://localhost:50316/pbure.html
-http://localhost:50316/gif/ex2p_hkt02.gif
-http://localhost:50316/web/index.html
-http://localhost:50316/gif/tet_i103.gif
-http://localhost:50316/gif/ex2exs03.gif
-http://localhost:50316/gif/ex2_jack.gif
-http://localhost:50316/gif/ex2ex1_0.jpg
-http://localhost:50316/gif/pb.gif
-http://localhost:50316/gif/ya_2b.gif
-http://localhost:50316/gif/ex2p_pul.jpg
-http://localhost:50316/gif/tet_i071.gif
-http://localhost:50316/Image4.gif
-http://localhost:50316/fl_ch_geo.html
-http://localhost:50316/dep/dep00.html
-http://localhost:50316/pdara.html
-http://localhost:50316/gif/ex2_n_dd.gif
-http://localhost:50316/gif/tet_i173.gif
-http://localhost:50316/gif/tet_mon1.gif%7F
-http://localhost:50316/gif/ex2sc01.gif
-http://localhost:50316/gif/ex2ex3_3.jpg
-http://localhost:50316/gif/ex2exsar.gif
-http://localhost:50316/pkai.html
-http://localhost:50316/gif/ya_9b.gif
-http://localhost:50316/gif/ex2p_grd.jpg
-http://localhost:50316/gif/skr_01_4.gif
-http://localhost:50316/fl_ex10.html
-http://localhost:50316/gif/flex2_34.jpg
-http://localhost:50316/gif/p.gif
-http://localhost:50316/gif/ex2_n_sg.gif
-http://localhost:50316/gif/tet03_05.gif
-http://localhost:50316/gif/ex2_hoku.gif
-http://localhost:50316/gif/ex2p_sha.jpg
-http://localhost:50316/gif/flex2_21.jpg
-http://localhost:50316/fl_ch_exo.html
-http://localhost:50316/gif/ex2p_sha01.gif
-http://localhost:50316/card/clow_a04.jpg
-http://localhost:50316/gif/ex2_n_ja.gif
-http://localhost:50316/gif/tet_i082.gif
-http://localhost:50316/gif/tet_i101.gif
-http://localhost:50316/gif/ex2exs01.gif
-http://localhost:50316/gif/prod_b.gif
-http://localhost:50316/gif/ex2_ind6.jpg
-http://localhost:50316/gif/flex2_10.gif
-http://localhost:50316/gif/ex2g1120.mov
-http://localhost:50316/gif/ex2p_are01.gif
-http://localhost:50316/gif/ex2p_ryu02.gif
-http://localhost:50316/gif/ex2p_pul.gif
-http://localhost:50316/gif/ex2gb04.gif
-http://localhost:50316/gif/tet_i171.gif
-http://localhost:50316/gif/ex2p_grd.gif
-http://localhost:50316/gif/ex2ex3_1.jpg
-http://localhost:50316/gif/ex2p_dhl01.gif
-http://localhost:50316/gif/scm_02_2.gif
-http://localhost:50316/gif/ex2p_zng01.gif
-http://localhost:50316/fl_ch_lan.html
-http://localhost:50316/gif/co_b.gif
-http://localhost:50316/gif/skr_01_2.gif
-http://localhost:50316/gif/flex2_32.jpg
-http://localhost:50316/gif/ex2logo2.gif
-http://localhost:50316/card/clow_a15.jpg
-http://localhost:50316/gif/ya_8.gif
-http://localhost:50316/gif/tet_i112.gif
-http://localhost:50316/gif/tet03_03.gif
-http://localhost:50316/gif/tet_yew.gif
-http://localhost:50316/gif/ex2_shge.gif
-http://localhost:50316/gif/skr_05_1.gif
-http://localhost:50316/gif/ex2p_jck.jpg
-http://localhost:50316/gif/ex2p_jck02.gif
-http://localhost:50316/gif/tet_uki1.gif%7F
-http://localhost:50316/gif/tet_20g1.gif%7F
-http://localhost:50316/gif/ex2p_sha.gif
-http://localhost:50316/gif/ex2sh120.gif
-http://localhost:50316/gif/ex2_skul.gif
-http://localhost:50316/pken.html
-http://localhost:50316/gif/ex2p_dru01.gif
-http://localhost:50316/gif/tet_ur3.gif
-http://localhost:50316/gif/tet_i08.gif
-http://localhost:50316/gif/ex2_ind4.jpg
-http://localhost:50316/gif/tet_i182.gif
-http://localhost:50316/card/clow_s_3.jpg
-http://localhost:50316/gif/ex2sc_na.gif
-http://localhost:50316/card/clow_a02.jpg
-http://localhost:50316/fl_ex3_0.html
-http://localhost:50316/gif/ex2gb02.gif
-http://localhost:50316/gif/kb.gif
-http://localhost:50316/gif/ex2ev01_1.gif
-http://localhost:50316/gif/tet_ev39.gif
-http://localhost:50316/gif/ex2ex09.gif
-http://localhost:50316/gif/ex2_c_sh3.jpg
-http://localhost:50316/gif/tet_i021.gif
-http://localhost:50316/gif/ex2p_are.jpg
-http://localhost:50316/pseacret.html
-http://localhost:50316/gif/ex2ev02_3.gif
-http://localhost:50316/gif/skr_logos.gif
-http://localhost:50316/gif/bbs_bu.gif
-http://localhost:50316/dep/main.html
-http://localhost:50316/gif/skr_bg.gif
-http://localhost:50316/gif/tet_i123.gif
-http://localhost:50316/gif/ya_4b.gif
-http://localhost:50316/gif/ex2p_doc.jpg
+http://localhost:64569/gif/ex2_c_ho3.jpg
+http://localhost:64569/gif/ex2p_chn01.gif
+http://localhost:64569/gif/tet_i01.gif
+http://localhost:64569/gif/tet_mon1.gif%7F
+http://localhost:64569/board/board01/
+http://localhost:64569/gif/tet_i072.gif
+http://localhost:64569/gif/ex2ex02.gif
+http://localhost:64569/gif/ex2_c_dh2.jpg
+http://localhost:64569/gif/skr_03_1.gif
+http://localhost:64569/gif/ex2p_chn.jpg
+http://localhost:64569/gif/ex2p_sag02.gif
+http://localhost:64569/gif/skr_01_5.gif
+http://localhost:64569/gif/flex2_18.jpg
+http://localhost:64569/news/press-release/arika-release_20230206.pdf
+http://localhost:64569/gif/tet_big1.gif%7F
+http://localhost:64569/gif/red.gif
+http://localhost:64569/gif/tet_i12.gif
+http://localhost:64569/board/board02/
+http://localhost:64569/card/clow_a15.jpg
+http://localhost:64569/gif/tet03_06.gif
+http://localhost:64569/gif/tet_i131.gif
+http://localhost:64569/card/clow_a02.jpg
+http://localhost:64569/gif/ex2exs02.gif
+http://localhost:64569/gif/%7Ftet_ev3j.gif
+http://localhost:64569/gif/eh_02_04.jpg
+http://localhost:64569/gif/skr_01tr_4.gif
+http://localhost:64569/news/press-release/arika-release_20240312.pdf
+http://localhost:64569/gif/scm_02_3.gif
+http://localhost:64569/special/sp_material/material_jp.html
+http://localhost:64569/gif/skr_logos.gif
+http://localhost:64569/gif/ex2p_veg.jpg
+http://localhost:64569/gif/skr_0101_5.gif
+http://localhost:64569/gif/skr_01_3.gif
+http://localhost:64569/gif/tet_i142.gif
+http://localhost:64569/gif/flex2_16.jpg
+http://localhost:64569/gif/tet_i011.gif
+http://localhost:64569/material/pickup_img/pickup_fexl-alpha.jpg
+http://localhost:64569/gif/ex2p_sdg.jpg
+http://localhost:64569/gif/flbg.gif
+http://localhost:64569/gif/skr_05_2.gif
+http://localhost:64569/gif/ya_9.gif
+http://localhost:64569/gif/tet_i10.gif
+http://localhost:64569/gif/tet03_04.gif
+http://localhost:64569/gif/ex2p_sha02.gif
+http://localhost:64569/card/clow_a13.jpg
+http://localhost:64569/gif/scm_n.jpg
+http://localhost:64569/gif/ex2_c_ho1.gif
+http://localhost:64569/gif/fl_menubg.gif
+http://localhost:64569/gif/tet_i081.gif
+http://localhost:64569/gif/skr_01po_2.gif
+http://localhost:64569/gif/%7Ftet_ev3h.gif
+http://localhost:64569/material/pickup_img/pickup_fexl_cd.jpg
+http://localhost:64569/gif/fl_bg1.gif
+http://localhost:64569/gif/ex2sc03.gif
+http://localhost:64569/gif/skr_01tr_2.gif
+http://localhost:64569/gif/flex2_27.jpg
+http://localhost:64569/gif/ex2p_zng02.gif
+http://localhost:64569/gif/tet_i022.gif
+http://localhost:64569/game/related_jp.html
+http://localhost:64569/gif/scm_02_1.gif
+http://localhost:64569/gif/skr_0101_3.gif
+http://localhost:64569/gif/ex2p_veg.gif
+http://localhost:64569/gif/skr_01_1.gif
+http://localhost:64569/gif/flex2_14.jpg
+http://localhost:64569/gif/ex2p_sdg.gif
+http://localhost:64569/gif/exa_dhal.gif
+http://localhost:64569/gif/ya_7.gif
+http://localhost:64569/gif/tet03_02.gif
+http://localhost:64569/card/clow_a11.jpg
+http://localhost:64569/gif/ex2p_ryu01.gif
+http://localhost:64569/gif/%7Ftet_ev3f.gif
+http://localhost:64569/gif/sakurabg.gif
+http://localhost:64569/gif/ex2hkt.mov
+http://localhost:64569/gif/ex2sc01.gif
+http://localhost:64569/lightbox.css
+http://localhost:64569/gif/tet_ev38.gif
+http://localhost:64569/gif/ex2p_ska02.gif
+http://localhost:64569/gif/tet_i151.gif
+http://localhost:64569/gif/flex2_25.jpg
+http://localhost:64569/gif/k.gif
+http://localhost:64569/gif/skr_0101_1.gif
+http://localhost:64569/gif/tet_ev23.jpg
+http://localhost:64569/gif/flex2_12.jpg
+http://localhost:64569/gif/tet04_01.gif
+http://localhost:64569/board/arikabbs00.cgi
+http://localhost:64569/board/sfex-s.cgi
+http://localhost:64569/material/img_jp_top5.jpg
+http://localhost:64569/gif/ex2sh120.mov
+http://localhost:64569/gif/ex2_dark.gif
+http://localhost:64569/gif/ex2p_kir.gif
+http://localhost:64569/gif/tet_i162.gif
+http://localhost:64569/gif/tet_i031.gif
+http://localhost:64569/gif/ex2scb06.gif
+http://localhost:64569/notice/notice_jp.html
+http://localhost:64569/gif/tet_ev36.gif
+http://localhost:64569/gif/flex2_23.jpg
+http://localhost:64569/gif/tet_irs2.gif
+http://localhost:64569/gif/ya_8b.gif
+http://localhost:64569/gif/ex2p_nns.gif
+http://localhost:64569/gif/ex2_n_gu.gif
+http://localhost:64569/gif/tet_i103.gif
+http://localhost:64569/gif/tet_ev21.jpg
+http://localhost:64569/gif/tet_yew.gif
+http://localhost:64569/gif/ex2p_veg01.gif
+http://localhost:64569/gif/ya_3.gif
+http://localhost:64569/gif/tet_i173.gif
+http://localhost:64569/material/img_jp_top3.jpg
+http://localhost:64569/gif/tet_ur3.gif
+http://localhost:64569/gif/tet_i08.gif
+http://localhost:64569/gif/tet_i042.gif
+http://localhost:64569/gif/flex2_34.jpg
+http://localhost:64569/gif/ex2p_ska.jpg
+http://localhost:64569/gif/ex2ex09.gif
+http://localhost:64569/gif/ex2scb04.gif
+http://localhost:64569/gif/tet_ev34.gif
+http://localhost:64569/gif/flex2_21.jpg
+http://localhost:64569/gif/ex2p_ros.gif
+http://localhost:64569/company/company_jp.html
+http://localhost:64569/gif/tet_grs.gif
+http://localhost:64569/gif/tet_i101.gif
+http://localhost:64569/gif/orange.gif
+http://localhost:64569/gif/flex2_10.gif
+http://localhost:64569/gif/ex2ch120.mov
+http://localhost:64569/gif/ya_1.gif
+http://localhost:64569/gif/tet_i171.gif
+http://localhost:64569/gif/ex2p_grd.gif
+http://localhost:64569/gif/tet_ur1.gif
+http://localhost:64569/gif/ex3_sy01_5.jpg
+http://localhost:64569/gif/tet_ev3e.gif
+http://localhost:64569/gif/tet_i06.gif
+http://localhost:64569/card/clow_a09.jpg
+http://localhost:64569/gif/hokutobg.gif
+http://localhost:64569/gif/tet_uki1.gif%7F
+http://localhost:64569/gif/tet_20g1.gif%7F
+http://localhost:64569/material/pickup_img/pickup_material.jpg
+http://localhost:64569/gif/exa_saku.gif
+http://localhost:64569/gif/ex2p_ska.gif
+http://localhost:64569/gif/ex2ex07.gif
+http://localhost:64569/gif/flex2_32.jpg
+http://localhost:64569/material/pickup_img/pickup_tekuteku.jpg
+http://localhost:64569/gif/skr_0102_6.gif
+http://localhost:64569/gif/ex3_index.jpg
+http://localhost:64569/gif/tet_i112.gif
+http://localhost:64569/js/jquery.flexslider.js
+http://localhost:64569/gif/tet_ev32.gif
+http://localhost:64569/gif/tet_cyan.gif
+http://localhost:64569/dep/dep01.html
+http://localhost:64569/gif/ex2p_blk01.gif
+http://localhost:64569/gif/ex2p_chu.gif
+http://localhost:64569/gif/ex2p_sag.jpg
+http://localhost:64569/gif/ex2tcb03.gif
+http://localhost:64569/gif/ex2p_sdg01.gif
+http://localhost:64569/js/jquery.smoothscroll.js
+http://localhost:64569/gif/ya_3b.gif
+http://localhost:64569/gif/tet_i182.gif
+http://localhost:64569/gif/tet_i051.gif
+http://localhost:64569/gif/tet_i17.gif
+http://localhost:64569/special/sp_interview/interview_jp.html
+http://localhost:64569/menu.html
+http://localhost:64569/gif/paple.gif
+http://localhost:64569/material/logo_arika.png
+http://localhost:64569/gif/ex3_sy01_3.jpg
+http://localhost:64569/gif/tet_i04.gif
+http://localhost:64569/gif/tet_ev3c.gif
+http://localhost:64569/gif/tet_i123.gif
+http://localhost:64569/gif/tet_ev41.jpg
+http://localhost:64569/gif/ex2ex05.gif
+http://localhost:64569/gif/skr_0102_4.gif
+http://localhost:64569/gif/skr_02_2.gif
+http://localhost:64569/gif/tet_ev30.gif
+http://localhost:64569/gif/tet_i062.gif
+http://localhost:64569/gif/ex2p_sag.gif
+http://localhost:64569/gif/ex2tcb01.gif
+http://localhost:64569/new/index.html
+http://localhost:64569/gif/tet_red.gif
+http://localhost:64569/prod/index.html
+http://localhost:64569/gif/tet_i15.gif
+http://localhost:64569/goods/goods_jp.html
+http://localhost:64569/gif/scm_s.jpg
+http://localhost:64569/gif/ex2_c_sh1.gif
+http://localhost:64569/gif/ex3_sy01_1.jpg
+http://localhost:64569/gif/tet_ev3a.gif
+http://localhost:64569/gif/tet_i02.gif
+http://localhost:64569/card/clow_a05.jpg
+http://localhost:64569/gif/tet_i121.gif
+http://localhost:64569/gif/flex2_30.gif
+http://localhost:64569/gif/ex2ex03.gif
+http://localhost:64569/gif/skr_0102_2.gif
+http://localhost:64569/gif/scm_bg.gif
+http://localhost:64569/gif/skr_01_6.gif
+http://localhost:64569/gif/flex2_19.jpg
+http://localhost:64569/gif/tet_rev1.gif%7F
+http://localhost:64569/gif/kano.gif
+http://localhost:64569/material/pickup_img/pickup_calendar.jpg
+http://localhost:64569/gif/tet_i13.gif
+http://localhost:64569/gif/skr_05_3.jpg
+http://localhost:64569/gif/tet03_07.gif
+http://localhost:64569/gif/tet_i132.gif
+http://localhost:64569/web/index.html
+http://localhost:64569/gif/ex2_c_ho2.jpg
+http://localhost:64569/gif/ex2op120.mov
+http://localhost:64569/js/script.js
+http://localhost:64569/card/clow_s_4.jpg
+http://localhost:64569/card/clow_a03.jpg
+http://localhost:64569/gif/ex2exs03.gif
+http://localhost:64569/gif/ex2ryu.mov
+http://localhost:64569/gif/tet_i071.gif
+http://localhost:64569/gif/ex2ex01.gif
+http://localhost:64569/js/lightbox.js
+http://localhost:64569/flexslider.css
+http://localhost:64569/gif/p.gif
+http://localhost:64569/gif/skr_0101_6.gif
+http://localhost:64569/gif/ex2p_sag01.gif
+http://localhost:64569/gif/skr_01_4.gif
+http://localhost:64569/gif/tet_i143.gif
+http://localhost:64569/gif/flex2_17.jpg
+http://localhost:64569/gif/tet_i11.gif
+http://localhost:64569/card/clow_a14.jpg
+http://localhost:64569/gif/tet03_05.gif
+http://localhost:64569/gif/ex2p_sha.jpg
+http://localhost:64569/gif/ex2sh120m.gif
+http://localhost:64569/gif/ex2_n_ja.gif
+http://localhost:64569/gif/tet_i082.gif
+http://localhost:64569/material/pickup_img/pickup_goods.jpg
+http://localhost:64569/card/clow_s_2.jpg
+http://localhost:64569/gif/ex2exs01.gif
+http://localhost:64569/card/clow_a01.jpg
+http://localhost:64569/gif/%7Ftet_ev3i.gif
+http://localhost:64569/gif/tet01_1.gif
+http://localhost:64569/board/main.html
+http://localhost:64569/material/pickup_img/pickup_shop.jpg
+http://localhost:64569/gif/skr_01tr_3.gif
+http://localhost:64569/main.css
+http://localhost:64569/gif/ex2_c_dh1.gif
+http://localhost:64569/gif/scm_02_2.gif
+http://localhost:64569/material/pickup_img/pickup_recruit.jpg
+http://localhost:64569/product/fexl_hp/jp/fexl_jp.html
+http://localhost:64569/gif/skr_01_2.gif
+http://localhost:64569/gif/tet_i141.gif
+http://localhost:64569/gif/flex2_15.jpg
+http://localhost:64569/gif/ya_8.gif
+http://localhost:64569/gif/skr_05_1.gif
+http://localhost:64569/card/clow_a12.jpg
+http://localhost:64569/gif/tet03_03.gif
+http://localhost:64569/gif/ex2p_sha01.gif
+http://localhost:64569/gif/ex2p_sha.gif
+http://localhost:64569/gif/ex2p_jck.jpg
+http://localhost:64569/gif/skr_01po_1.gif
+http://localhost:64569/gif/tet_org.gif
+http://localhost:64569/gif/ex2sh120.gif
+http://localhost:64569/gif/%7Ftet_ev3g.gif
+http://localhost:64569/gif/ex2p_ryu02.gif
+http://localhost:64569/gif/smc_logos.gif
+http://localhost:64569/gif/ex2sc_na.gif
+http://localhost:64569/gif/ex2sc02.gif
+http://localhost:64569/gif/skr_01tr_1.gif
+http://localhost:64569/gif/tet_ev39.gif
+http://localhost:64569/gif/flex2_26.jpg
+http://localhost:64569/gif/tet_i152.gif
+http://localhost:64569/gif/ex2p_zng01.gif
+http://localhost:64569/gif/tet_i021.gif
+http://localhost:64569/game/game_jp.html
+http://localhost:64569/gif/skr_0101_2.gif
+http://localhost:64569/gif/ex2p_doc.jpg
+http://localhost:64569/gif/flex2_13.jpg
+http://localhost:64569/gif/tet04_02.gif
+http://localhost:64569/gif/ya_7b.gif
+http://localhost:64569/special/sp_wallpaper/wallpaper_jp.html
+http://localhost:64569/gif/tet_i091.gif
+http://localhost:64569/gif/ya_6.gif
+http://localhost:64569/card/clow_a10.jpg
+http://localhost:64569/gif/tet03_01.gif
+http://localhost:64569/material/img_jp_top6.jpg
+http://localhost:64569/gif/ex2_c_gr1.jpg
+http://localhost:64569/gif/tetrlogo.gif
+http://localhost:64569/gif/skr_logo.gif
+http://localhost:64569/gif/ex2p_ska01.gif
+http://localhost:64569/gif/tet_ev37.gif
+http://localhost:64569/recruit/recruit_jp.html
+http://localhost:64569/gif/tet_ev22.jpg
+http://localhost:64569/gif/ex2p_doc.gif
+http://localhost:64569/gif/ex2p_zng.jpg
+http://localhost:64569/gif/flex2_11.jpg
+http://localhost:64569/gif/ex2p_veg02.gif
+http://localhost:64569/gif/ya_4.gif
+http://localhost:64569/index_en.html
+http://localhost:64569/gif/flex2_00.gif
+http://localhost:64569/material/img_jp_top4.jpg
+http://localhost:64569/gif/tet_i043.gif
+http://localhost:64569/gif/tet_i09.gif
+http://localhost:64569/material/pickup_img/pickup_interview.jpg
+http://localhost:64569/plan/index.html
+http://localhost:64569/news/press-release/arika-release_20211217.pdf
+http://localhost:64569/gif/tet_i161.gif
+http://localhost:64569/gif/tet_ev35.gif
+http://localhost:64569/gif/flex2_22.jpg
+http://localhost:64569/gif/tet_irs1.gif
+http://localhost:64569/news/press-release/arika-release_20211025.pdf
+http://localhost:64569/gif/tet_i102.gif
+http://localhost:64569/gif/ex2p_zng.gif
+http://localhost:64569/gif/green.gif
+http://localhost:64569/material/pickup_img/pickup_news.jpg
+http://localhost:64569/dep/dep00.html
+http://localhost:64569/gif/ya_2.gif
+http://localhost:64569/gif/ex2ev01_2.gif
+http://localhost:64569/gif/tet_i172.gif
+http://localhost:64569/material/img_jp_top2.jpg
+http://localhost:64569/gif/tet_i07.gif
+http://localhost:64569/gif/tet_i041.gif
+http://localhost:64569/gif/ex2op160.mov
+http://localhost:64569/gif/tet_ur2.gif
+http://localhost:64569/gif/ex3_sy01_6.jpg
+http://localhost:64569/material/chara_knitty.png
+http://localhost:64569/gif/skr_04_1.gif
+http://localhost:64569/gif/flex2_33.jpg
+http://localhost:64569/gif/ex2ex08.gif
+http://localhost:64569/gif/ya_9b.gif
+http://localhost:64569/gif/skr_0102_7.gif
+http://localhost:64569/gif/tet_ev33.gif
+http://localhost:64569/gif/tet_zen.gif
+http://localhost:64569/js/jquery.js
+http://localhost:64569/gif/prod_b.gif
+http://localhost:64569/gif/ex2p_sdg02.gif
+http://localhost:64569/gif/tet_i183.gif
+http://localhost:64569/gif/tet_blue.gif
+http://localhost:64569/gif/tet_i18.gif
+http://localhost:64569/gif/ex2plogo0.gif
+http://localhost:64569/material/img_jp_top0.jpg
+http://localhost:64569/gif/tet_i05.gif
+http://localhost:64569/gif/ex3_sy01_4.jpg
+http://localhost:64569/gif/tet_ev3d.gif
+http://localhost:64569/news/news_jp.html
+http://localhost:64569/info_jp/top-umekomi.php
+http://localhost:64569/card/clow_a08.jpg
+http://localhost:64569/gif/flex2_31.jpg
+http://localhost:64569/gif/skr_mark.gif
+http://localhost:64569/gif/ex2ex06.gif
+http://localhost:64569/gif/skr_0102_5.gif
+http://localhost:64569/gif/ex2scb01.gif
+http://localhost:64569/gif/skr_02_3.gif
+http://localhost:64569/gif/tet_i111.gif
+http://localhost:64569/product/pitapat/index.html
+http://localhost:64569/gif/tet_ev31.gif
+http://localhost:64569/gif/flex2_20.gif
+http://localhost:64569/news/press-release/arika-release_20240220.pdf
+http://localhost:64569/gif/prod_bu.gif
+http://localhost:64569/gif/ex2tcb02.gif
+http://localhost:64569/gif/scm_logo.gif
+http://localhost:64569/gif/tet_pap.gif
+http://localhost:64569/gif/ex2p_hkt.gif
+http://localhost:64569/gif/tet_i181.gif
+http://localhost:64569/gif/tet_i16.gif
+http://localhost:64569/news/press-release/arika-release_20240423.pdf
+http://localhost:64569/dep/main.html
+http://localhost:64569/gif/ex2p_gai.gif
+http://localhost:64569/gif/skr_bg.gif
+http://localhost:64569/material/pickup_img/pickup_line_jp.jpg
+http://localhost:64569/gif/ex3_sy01_2.jpg
+http://localhost:64569/gif/tet_i03.gif
+http://localhost:64569/gif/tet_ev3b.gif
+http://localhost:64569/card/clow_a06.jpg
+http://localhost:64569/gif/tet_i122.gif
+http://localhost:64569/gif/eh_02_08.jpg
+http://localhost:64569/material/pickup_img/pickup_fexlad.jpg
+http://localhost:64569/gif/ex2ex04.gif
+http://localhost:64569/gif/ex2ryu.gif
+http://localhost:64569/gif/ex_alogo.gif
+http://localhost:64569/gif/skr_02_1.gif
+http://localhost:64569/gif/fl_slogo%7F.gif
+http://localhost:64569/gif/skr_0102_3.gif
+http://localhost:64569/board/board00/
+http://localhost:64569/gif/ex2ryu_m.gif
+http://localhost:64569/gif/tet_i061.gif
+http://localhost:64569/gif/tet_tls1.gif%7F
+http://localhost:64569/gif/tet_grn.gif
+http://localhost:64569/gif/cyan.gif
+http://localhost:64569/gif/tet_i14.gif
+http://localhost:64569/gif/skr_05_4.jpg
 
-FINISHED --2026-05-16 05:34:37--
-Total wall clock time: 1.3s
-Downloaded: 178 files, 802K in 0s (2.24 GB/s)
+FINISHED --2026-05-16 22:56:17--
+Total wall clock time: 0.2s
+Downloaded: 240 files, 1.1M in 0s (3.12 GB/s)

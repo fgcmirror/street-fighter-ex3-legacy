@@ -20,6 +20,14 @@
     },
     {
       "ts": "20001009182702",
+      "asset": "gif/bbs_b.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/bbs_bu.gif"
+    },
+    {
+      "ts": "20001009182702",
       "asset": "gif/bg.gif"
     },
     {
@@ -101,6 +109,14 @@
     {
       "ts": "20001009182702",
       "asset": "gif/clow_s4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/co_b.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/co_bu.gif"
     },
     {
       "ts": "20001009182702",
@@ -217,10 +233,629 @@
     {
       "ts": "20001009182702",
       "asset": "gif/ex2_c_dd1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_dh3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_gu1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ha1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ho4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ka1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ke1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_na1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_ry1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sd1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sh2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sh3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sk1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sk2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_sk3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_za1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_za2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_c_za3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_chun.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_dhal.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ev41.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_garu.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_guil.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_haya.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_hoku.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind5.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ind6.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_jack.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_kair.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ken.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ba.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_bl.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ch.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_dd.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_dh.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ga.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ha.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ho.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ka.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ke.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_na.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_ry.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_sg.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_sh.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_sk.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_n_za.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_nana.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_ryu.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_shar.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_shge.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_skul.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2_zang.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2cb01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2cb02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2cb03.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2cb_na.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2cbr01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ch120.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ch120m.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev01_1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev01_4.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev01_6.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev01_7.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev01_8.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev02_2.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev02_3.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev03_1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev03_2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ev03_3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex1_0.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex1_1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex1_2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex1_3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex1_4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex2_1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex2_2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex2_3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_0.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_1.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_2.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_3.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_4.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_5.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex3_6.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2ex_na.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2exa01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2exsar.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2g1120.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2g1120.mov"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2g1120m.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2gb01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2gb02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2gb04.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2gb_na.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2hkt.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2hkt_m.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2logo2.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2logo_1.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2op01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_are.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_are.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_are01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_are02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_bal.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_bal.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_bal01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_bal02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_blk.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_blk.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_blk02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_chn02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dhl.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dhl.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dhl01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dhl02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_doc01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_doc02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dru.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dru.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dru01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_dru02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_gai.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_gai01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_gai02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_grd.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_grd01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_grd02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_hkt.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_hkt01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_hkt02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_jck.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_jck01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_jck02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ken.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ken.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ken01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ken02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_kir.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_kir01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_kir02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_nns.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_nns01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_nns02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_pul.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_pul.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_pul01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_pul02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ros.jpg"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ros01.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ros02.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ryu.gif"
+    },
+    {
+      "ts": "20001009182702",
+      "asset": "gif/ex2p_ryu.jpg"
     }
   ],
   "missing_assets": [
-    "Image4.gif",
     "board/board00/index.html",
     "board/board01/index.html",
     "board/board02/index.html",
@@ -228,11 +863,120 @@
     "card/clow_a01.jpg",
     "card/clow_a02.jpg",
     "card/clow_a03.jpg",
+    "card/clow_a05.jpg",
+    "card/clow_a06.jpg",
+    "card/clow_a08.jpg",
+    "card/clow_a09.jpg",
+    "card/clow_a10.jpg",
+    "card/clow_a11.jpg",
+    "card/clow_a12.jpg",
+    "card/clow_a13.jpg",
+    "card/clow_a14.jpg",
+    "card/clow_a15.jpg",
+    "card/clow_s_2.jpg",
+    "card/clow_s_4.jpg",
+    "company/company_jp.html",
+    "dep/dep00.html",
+    "dep/dep01.html",
+    "dep/main.html",
     "ex3_i_map.html",
+    "flexslider.css",
+    "game/game_jp.html",
+    "game/related_jp.html",
     "gif/cyan.gif",
     "gif/eh_02_04.jpg",
     "gif/eh_02_08.jpg",
-    "gif/ex2_c_dh1.gif"
+    "gif/ex2_c_dh1.gif",
+    "gif/ex2_c_dh2.jpg",
+    "gif/ex2_c_gr1.jpg",
+    "gif/ex2_c_ho1.gif",
+    "gif/ex2_c_ho2.jpg",
+    "gif/ex2_c_ho3.jpg",
+    "gif/ex2_c_sh1.gif",
+    "gif/ex2_dark.gif",
+    "gif/ex2_n_gu.gif",
+    "gif/ex2_n_ja.gif",
+    "gif/ex2ch120.mov",
+    "gif/ex2ev01_2.gif",
+    "gif/ex2ex01.gif",
+    "gif/ex2ex02.gif",
+    "gif/ex2ex03.gif",
+    "gif/ex2ex04.gif",
+    "gif/ex2ex05.gif",
+    "gif/ex2ex06.gif",
+    "gif/ex2ex07.gif",
+    "gif/ex2ex08.gif",
+    "gif/ex2ex09.gif",
+    "gif/ex2exs01.gif",
+    "gif/ex2exs02.gif",
+    "gif/ex2exs03.gif",
+    "gif/ex2hkt.mov",
+    "gif/ex2op120.mov",
+    "gif/ex2op160.mov",
+    "gif/ex2p_blk01.gif",
+    "gif/ex2p_chn.jpg",
+    "gif/ex2p_chn01.gif",
+    "gif/ex2p_chu.gif",
+    "gif/ex2p_doc.gif",
+    "gif/ex2p_doc.jpg",
+    "gif/ex2p_gai.gif",
+    "gif/ex2p_grd.gif",
+    "gif/ex2p_hkt.gif",
+    "gif/ex2p_jck.jpg",
+    "gif/ex2p_kir.gif",
+    "gif/ex2p_nns.gif",
+    "gif/ex2p_ros.gif",
+    "goods/goods_jp.html",
+    "index_en.html",
+    "js/jquery.flexslider.js",
+    "js/jquery.js",
+    "js/jquery.smoothscroll.js",
+    "js/lightbox.js",
+    "js/script.js",
+    "lightbox.css",
+    "main.css",
+    "material/chara_knitty.png",
+    "material/img_jp_top0.jpg",
+    "material/img_jp_top2.jpg",
+    "material/img_jp_top3.jpg",
+    "material/img_jp_top4.jpg",
+    "material/img_jp_top5.jpg",
+    "material/img_jp_top6.jpg",
+    "material/img_week1.gif",
+    "material/img_week2.gif",
+    "material/img_week3.gif",
+    "material/img_week4.gif",
+    "material/img_week5.gif",
+    "material/img_week6.gif",
+    "material/img_week7.gif",
+    "material/logo_arika.png",
+    "material/pickup_img/pickup_calendar.jpg",
+    "material/pickup_img/pickup_fexl-alpha.jpg",
+    "material/pickup_img/pickup_fexl_cd.jpg",
+    "material/pickup_img/pickup_fexlad.jpg",
+    "material/pickup_img/pickup_goods.jpg",
+    "material/pickup_img/pickup_interview.jpg",
+    "material/pickup_img/pickup_line_jp.jpg",
+    "material/pickup_img/pickup_material.jpg",
+    "material/pickup_img/pickup_news.jpg",
+    "material/pickup_img/pickup_recruit.jpg",
+    "material/pickup_img/pickup_shop.jpg",
+    "material/pickup_img/pickup_tekuteku.jpg",
+    "menu.html",
+    "news/news_jp.html",
+    "news/press-release/arika-release_20211025.pdf",
+    "news/press-release/arika-release_20211217.pdf",
+    "news/press-release/arika-release_20230206.pdf",
+    "news/press-release/arika-release_20240220.pdf",
+    "news/press-release/arika-release_20240312.pdf",
+    "news/press-release/arika-release_20240423.pdf",
+    "notice/notice_jp.html",
+    "product/fexl_hp/jp/fexl_jp.html",
+    "product/pitapat/index.html",
+    "recruit/recruit_jp.html",
+    "special/sp_interview/interview_jp.html",
+    "special/sp_material/material_jp.html",
+    "special/sp_wallpaper/wallpaper_jp.html"
   ],
   "captured_at": "2026-05-16T08:18:14.314322Z",
   "tool": "wget",
